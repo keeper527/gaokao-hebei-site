@@ -1,7 +1,7 @@
 {
  "ok": true,
  "site": "gaokao-hebei-static-site",
- "generated_at": "2026-12-07T22:28:35+08:00",
+ "generated_at": "2026-12-08T19:37:08+08:00",
  "note": "静态正式版：只读站点，页面不在浏览器侧算方案；每个案例的方案件与 outputs/plans 逐行同源。自定义分数按 10 分一档预生成（取最近档）；精确到 1 分请以省考试院一分一档表核对位次（数据来源见使用说明）。",
  "default": "C1",
  "cases": [
@@ -2327,7 +2327,7 @@
    }
   ],
   "source": "data/cache/score-bands",
-  "generated_at": "2026-12-07T22:21:07+08:00"
+  "generated_at": "2026-12-08T19:32:11+08:00"
  },
- "content_rev": "015a2fc080a9bd411ee83d37c9082496be0dad3ff15d5ad5bf61aa62c5a95bc6"
+ "content_rev": "c432beb0f715f27be19dae63833ef1aef502170415918d03a4d38b74171e93eb"
 }

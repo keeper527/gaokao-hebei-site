@@ -6542,7 +6542,7 @@
    ],
    "b1_notes": [
     "B1-R5: ref_cons=max(ref_v1,p60) 参考位次上调（+21.31%），层 wen→absolute_bao",
-    "B1-R2: volatile（rank_cv ≥ 动态 p90 0.1303），绝对保底→bao"
+    "B1-R2: volatile（rank_cv ≥ 动态 p90 0.1304），绝对保底→bao"
    ],
    "charter": {
     "status": "no_hard",
