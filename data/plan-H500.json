@@ -4454,7 +4454,9 @@
    "uncovered_slots": [],
    "n_major_named_rows": 4,
    "n_alias_rows": 0,
-   "uncovered_alias_declared": []
+   "uncovered_alias_declared": [],
+   "n_unit_uncovered_rows": 0,
+   "unit_uncovered": []
   },
   "layer_order": [
    "chong",
