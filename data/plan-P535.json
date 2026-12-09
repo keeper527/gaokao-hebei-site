@@ -35,6 +35,7 @@
   {
    "slot": 1,
    "school": "西安医学院",
+   "school_display": "西安医学院（公办）",
    "school_key": "西安医学院[公办]",
    "major": "预防医学",
    "direction": "",
@@ -94,6 +95,7 @@
   {
    "slot": 2,
    "school": "沈阳大学",
+   "school_display": "沈阳大学（公办）",
    "school_key": "沈阳大学[公办]",
    "major": "建筑学",
    "direction": "",
@@ -153,6 +155,7 @@
   {
    "slot": 3,
    "school": "云南财经大学",
+   "school_display": "云南财经大学（公办）",
    "school_key": "云南财经大学(昆明市)[公办]",
    "major": "供应链管理",
    "direction": "",
@@ -212,6 +215,7 @@
   {
    "slot": 4,
    "school": "内蒙古科技大学",
+   "school_display": "内蒙古科技大学（公办）",
    "school_key": "内蒙古科技大学(包头市)[公办]",
    "major": "智能建造",
    "direction": "",
@@ -241,6 +245,7 @@
   {
    "slot": 5,
    "school": "中南林业科技大学",
+   "school_display": "中南林业科技大学（公办）",
    "school_key": "中南林业科技大学[公办]",
    "major": "园林",
    "direction": "",
@@ -300,6 +305,7 @@
   {
    "slot": 6,
    "school": "唐山学院",
+   "school_display": "唐山学院（公办）",
    "school_key": "唐山学院[公办]",
    "major": "软件工程",
    "direction": "",
@@ -413,6 +419,7 @@
   {
    "slot": 7,
    "school": "河北地质大学",
+   "school_display": "河北地质大学（公办）",
    "school_key": "河北地质大学[公办]",
    "major": "勘查技术与工程",
    "direction": "",
@@ -501,6 +508,7 @@
   {
    "slot": 8,
    "school": "遵义医科大学医学与科技学院",
+   "school_display": "遵义医科大学医学与科技学院（独立学院）",
    "school_key": "遵义医科大学医学与科技学院[独立学院]",
    "major": "临床医学",
    "direction": "",
@@ -589,6 +597,7 @@
   {
    "slot": 9,
    "school": "江西理工大学",
+   "school_display": "江西理工大学（公办）",
    "school_key": "江西理工大学[公办]",
    "major": "土木工程",
    "direction": "",
@@ -677,6 +686,7 @@
   {
    "slot": 10,
    "school": "北华航天工业学院",
+   "school_display": "北华航天工业学院（公办）",
    "school_key": "北华航天工业学院(廊坊市)[公办]",
    "major": "人力资源管理",
    "direction": "",
@@ -734,6 +744,7 @@
   {
    "slot": 11,
    "school": "赣南医科大学",
+   "school_display": "赣南医科大学（公办）",
    "school_key": "赣南医科大学(赣州市)[公办]",
    "major": "生物医学科学",
    "direction": "",
@@ -763,6 +774,7 @@
   {
    "slot": 12,
    "school": "沈阳工业大学",
+   "school_display": "沈阳工业大学（公办）",
    "school_key": "沈阳工业大学[公办]",
    "major": "通信工程",
    "direction": "中外合作办学",
@@ -851,6 +863,7 @@
   {
    "slot": 13,
    "school": "河北农业大学",
+   "school_display": "河北农业大学（保定校区）（公办）",
    "school_key": "河北农业大学(保定校区)[公办]",
    "major": "城乡规划",
    "direction": "",
@@ -880,6 +893,7 @@
   {
    "slot": 14,
    "school": "湖南农业大学",
+   "school_display": "湖南农业大学（公办）",
    "school_key": "湖南农业大学(长沙市)[公办]",
    "major": "水生动物医学",
    "direction": "",
@@ -909,6 +923,7 @@
   {
    "slot": 15,
    "school": "蚌埠医科大学",
+   "school_display": "蚌埠医科大学（公办）",
    "school_key": "蚌埠医科大学[公办]",
    "major": "食品质量与安全",
    "direction": "",
@@ -966,6 +981,7 @@
   {
    "slot": 16,
    "school": "河北中医药大学",
+   "school_display": "河北中医药大学（公办）",
    "school_key": "河北中医药大学[公办]",
    "major": "护理学",
    "direction": "",
@@ -1025,6 +1041,7 @@
   {
    "slot": 17,
    "school": "邯郸学院",
+   "school_display": "邯郸学院（公办）",
    "school_key": "邯郸学院[公办]",
    "major": "财务管理",
    "direction": "",
@@ -1171,6 +1188,7 @@
   {
    "slot": 18,
    "school": "安徽师范大学",
+   "school_display": "安徽师范大学（公办）",
    "school_key": "安徽师范大学(芜湖市)[公办]",
    "major": "俄语",
    "direction": "",
@@ -1200,6 +1218,7 @@
   {
    "slot": 19,
    "school": "河南城建学院",
+   "school_display": "河南城建学院（公办）",
    "school_key": "河南城建学院(平顶山市)[公办]",
    "major": "数字媒体技术",
    "direction": "",
@@ -1259,6 +1278,7 @@
   {
    "slot": 20,
    "school": "商丘师范学院",
+   "school_display": "商丘师范学院（公办）",
    "school_key": "商丘师范学院[公办]",
    "major": "人工智能",
    "direction": "",
@@ -1376,6 +1396,7 @@
   {
    "slot": 21,
    "school": "东华理工大学",
+   "school_display": "东华理工大学（公办）",
    "school_key": "东华理工大学[公办]",
    "major": "地下水科学与工程",
    "direction": "",
@@ -1405,6 +1426,7 @@
   {
    "slot": 22,
    "school": "新疆医科大学",
+   "school_display": "新疆医科大学（公办）",
    "school_key": "新疆医科大学(乌鲁木齐市)[公办]",
    "major": "康复治疗学",
    "direction": "",
@@ -1493,6 +1515,7 @@
   {
    "slot": 23,
    "school": "内蒙古农业大学",
+   "school_display": "内蒙古农业大学（公办）",
    "school_key": "内蒙古农业大学[公办]",
    "major": "乳品工程",
    "direction": "",
@@ -1552,6 +1575,7 @@
   {
    "slot": 24,
    "school": "吉林化工大学",
+   "school_display": "吉林化工大学（公办）",
    "school_key": "吉林化工大学[公办]",
    "major": "材料化学",
    "direction": "",
@@ -1665,6 +1689,7 @@
   {
    "slot": 25,
    "school": "三明学院",
+   "school_display": "三明学院（公办）",
    "school_key": "三明学院[公办]",
    "major": "电气工程与智能控制",
    "direction": "",
@@ -1807,6 +1832,7 @@
   {
    "slot": 26,
    "school": "湖南中医药大学",
+   "school_display": "湖南中医药大学（公办）",
    "school_key": "湖南中医药大学[公办]",
    "major": "护理学",
    "direction": "中医智护方向",
@@ -1864,6 +1890,7 @@
   {
    "slot": 27,
    "school": "东南大学成贤学院",
+   "school_display": "东南大学成贤学院（独立学院）",
    "school_key": "东南大学成贤学院[独立学院]",
    "major": "机械设计制造及其自动化",
    "direction": "",
@@ -1894,6 +1921,7 @@
   {
    "slot": 28,
    "school": "民政职业大学",
+   "school_display": "民政职业大学（公办）",
    "school_key": "民政职业大学[公办]",
    "major": "现代殡葬管理",
    "direction": "",
@@ -2011,6 +2039,7 @@
   {
    "slot": 29,
    "school": "塔里木大学",
+   "school_display": "塔里木大学（公办）",
    "school_key": "塔里木大学[公办]",
    "major": "通信工程",
    "direction": "",
@@ -2186,6 +2215,7 @@
   {
    "slot": 30,
    "school": "沈阳建筑大学",
+   "school_display": "沈阳建筑大学（公办）",
    "school_key": "沈阳建筑大学[公办]",
    "major": "城乡规划",
    "direction": "",
@@ -2304,6 +2334,7 @@
   {
    "slot": 31,
    "school": "赣南科技学院",
+   "school_display": "赣南科技学院（公办）",
    "school_key": "赣南科技学院(赣州市)[公办]",
    "major": "网络空间安全",
    "direction": "",
@@ -2421,6 +2452,7 @@
   {
    "slot": 32,
    "school": "淮北师范大学",
+   "school_display": "淮北师范大学（公办）",
    "school_key": "淮北师范大学[公办]",
    "major": "教育技术学",
    "direction": "",
@@ -2481,6 +2513,7 @@
   {
    "slot": 33,
    "school": "北华航天工业学院",
+   "school_display": "北华航天工业学院（公办）",
    "school_key": "北华航天工业学院(廊坊市)[公办]",
    "major": "复合材料与工程",
    "direction": "",
@@ -2540,6 +2573,7 @@
   {
    "slot": 34,
    "school": "邯郸学院",
+   "school_display": "邯郸学院（公办）",
    "school_key": "邯郸学院[公办]",
    "major": "电气工程及其自动化",
    "direction": "",
@@ -2686,6 +2720,7 @@
   {
    "slot": 35,
    "school": "山西师范大学",
+   "school_display": "山西师范大学（公办）",
    "school_key": "山西师范大学[公办]",
    "major": "生态学",
    "direction": "",
@@ -2804,6 +2839,7 @@
   {
    "slot": 36,
    "school": "宁夏医科大学",
+   "school_display": "宁夏医科大学（公办）",
    "school_key": "宁夏医科大学(银川市)[公办]",
    "major": "预防医学",
    "direction": "",
@@ -2834,6 +2870,7 @@
   {
    "slot": 37,
    "school": "贵州财经大学",
+   "school_display": "贵州财经大学（公办）",
    "school_key": "贵州财经大学(贵阳市)[公办]",
    "major": "劳动与社会保障",
    "direction": "",
@@ -2864,6 +2901,7 @@
   {
    "slot": 38,
    "school": "塔里木大学",
+   "school_display": "塔里木大学（公办）",
    "school_key": "塔里木大学[公办]",
    "major": "车辆工程",
    "direction": "",
@@ -3039,6 +3077,7 @@
   {
    "slot": 39,
    "school": "福建医科大学",
+   "school_display": "福建医科大学（公办）",
    "school_key": "福建医科大学(福州市)[公办]",
    "major": "助产学",
    "direction": "",
@@ -3127,6 +3166,7 @@
   {
    "slot": 40,
    "school": "温州肯恩大学",
+   "school_display": "温州肯恩大学（中外合作办学）",
    "school_key": "温州肯恩大学[中外合作办学]",
    "major": "心理学",
    "direction": "中外合作办学",
@@ -3187,6 +3227,7 @@
   {
    "slot": 41,
    "school": "唐山学院",
+   "school_display": "唐山学院（公办）",
    "school_key": "唐山学院[公办]",
    "major": "自动化",
    "direction": "",
@@ -3304,6 +3345,7 @@
   {
    "slot": 42,
    "school": "山西中医药大学",
+   "school_display": "山西中医药大学（公办）",
    "school_key": "山西中医药大学(晋中市)[公办]",
    "major": "中药资源与开发",
    "direction": "",
@@ -3363,6 +3405,7 @@
   {
    "slot": 43,
    "school": "安徽建筑大学",
+   "school_display": "安徽建筑大学（公办）",
    "school_key": "安徽建筑大学(合肥市)[公办]",
    "major": "环境工程",
    "direction": "",
@@ -3392,6 +3435,7 @@
   {
    "slot": 44,
    "school": "河南科技学院",
+   "school_display": "河南科技学院（公办）",
    "school_key": "河南科技学院(新乡市)[公办]",
    "major": "制药工程",
    "direction": "",
@@ -3451,6 +3495,7 @@
   {
    "slot": 45,
    "school": "河北经贸大学",
+   "school_display": "河北经贸大学（公办）",
    "school_key": "河北经贸大学[公办]",
    "major": "会展经济与管理",
    "direction": "",
@@ -3510,6 +3555,7 @@
   {
    "slot": 46,
    "school": "大连工业大学",
+   "school_display": "大连工业大学（公办）",
    "school_key": "大连工业大学[公办]",
    "major": "风景园林",
    "direction": "",
@@ -3627,6 +3673,7 @@
   {
    "slot": 47,
    "school": "齐鲁医药学院",
+   "school_display": "齐鲁医药学院（民办）",
    "school_key": "齐鲁医药学院(淄博市)[民办]",
    "major": "临床医学",
    "direction": "",
@@ -3686,6 +3733,7 @@
   {
    "slot": 48,
    "school": "南京审计大学金审学院",
+   "school_display": "南京审计大学金审学院（独立学院）",
    "school_key": "南京审计大学金审学院[独立学院]",
    "major": "计算机科学与技术",
    "direction": "",
@@ -3715,6 +3763,7 @@
   {
    "slot": 49,
    "school": "合肥师范学院",
+   "school_display": "合肥师范学院（公办）",
    "school_key": "合肥师范学院[公办]",
    "major": "数学与应用数学",
    "direction": "",
@@ -3774,6 +3823,7 @@
   {
    "slot": 50,
    "school": "昆明医科大学海源学院",
+   "school_display": "昆明医科大学海源学院（独立学院）",
    "school_key": "昆明医科大学海源学院[独立学院]",
    "major": "口腔医学",
    "direction": "",
@@ -3833,6 +3883,7 @@
   {
    "slot": 51,
    "school": "内蒙古农业大学",
+   "school_display": "内蒙古农业大学（公办）",
    "school_key": "内蒙古农业大学[公办]",
    "major": "农业水利工程",
    "direction": "",
@@ -3892,6 +3943,7 @@
   {
    "slot": 52,
    "school": "塔里木大学",
+   "school_display": "塔里木大学（公办）",
    "school_key": "塔里木大学[公办]",
    "major": "物联网工程",
    "direction": "",
@@ -4065,6 +4117,7 @@
   {
    "slot": 53,
    "school": "商洛学院",
+   "school_display": "商洛学院（公办）",
    "school_key": "商洛学院[公办]",
    "major": "网络工程",
    "direction": "",
@@ -4094,6 +4147,7 @@
   {
    "slot": 54,
    "school": "山西工学院",
+   "school_display": "山西工学院（公办）",
    "school_key": "山西工学院[公办]",
    "major": "车辆工程",
    "direction": "",
@@ -4121,6 +4175,7 @@
   {
    "slot": 55,
    "school": "云南财经大学",
+   "school_display": "云南财经大学（公办）",
    "school_key": "云南财经大学(昆明市)[公办]",
    "major": "行政管理",
    "direction": "",
@@ -4180,6 +4235,7 @@
   {
    "slot": 56,
    "school": "洛阳理工学院",
+   "school_display": "洛阳理工学院（公办）",
    "school_key": "洛阳理工学院[公办]",
    "major": "应用化学",
    "direction": "",
@@ -4297,6 +4353,7 @@
   {
    "slot": 57,
    "school": "三明学院",
+   "school_display": "三明学院（公办）",
    "school_key": "三明学院[公办]",
    "major": "机器人工程",
    "direction": "",
@@ -4441,6 +4498,7 @@
   {
    "slot": 58,
    "school": "北华航天工业学院",
+   "school_display": "北华航天工业学院（公办）",
    "school_key": "北华航天工业学院(廊坊市)[公办]",
    "major": "功能材料",
    "direction": "",
@@ -4498,6 +4556,7 @@
   {
    "slot": 59,
    "school": "成都医学院",
+   "school_display": "成都医学院（公办）",
    "school_key": "成都医学院[公办]",
    "major": "药物制剂",
    "direction": "",
@@ -4586,6 +4645,7 @@
   {
    "slot": 60,
    "school": "内蒙古农业大学",
+   "school_display": "内蒙古农业大学（公办）",
    "school_key": "内蒙古农业大学[公办]",
    "major": "水文与水资源工程",
    "direction": "",
@@ -4645,6 +4705,7 @@
   {
    "slot": 61,
    "school": "北部湾大学",
+   "school_display": "北部湾大学（公办）",
    "school_key": "北部湾大学[公办]",
    "major": "海洋科学",
    "direction": "",
@@ -4762,6 +4823,7 @@
   {
    "slot": 62,
    "school": "河北农业大学",
+   "school_display": "河北农业大学（保定校区）（公办）",
    "school_key": "河北农业大学(保定校区)[公办]",
    "major": "给排水科学与工程",
    "direction": "",
@@ -4791,6 +4853,7 @@
   {
    "slot": 63,
    "school": "河北中医药大学",
+   "school_display": "河北中医药大学（公办）",
    "school_key": "河北中医药大学[公办]",
    "major": "汉语国际教育",
    "direction": "",
@@ -4850,6 +4913,7 @@
   {
    "slot": 64,
    "school": "温州肯恩大学",
+   "school_display": "温州肯恩大学（中外合作办学）",
    "school_key": "温州肯恩大学[中外合作办学]",
    "major": "传播学",
    "direction": "中外合作办学",
@@ -4909,6 +4973,7 @@
   {
    "slot": 65,
    "school": "内蒙古工业大学",
+   "school_display": "内蒙古工业大学（公办）",
    "school_key": "内蒙古工业大学(呼和浩特市)[公办]",
    "major": "智能建造",
    "direction": "",
@@ -4938,6 +5003,7 @@
   {
    "slot": 66,
    "school": "河北经贸大学",
+   "school_display": "河北经贸大学（公办）",
    "school_key": "河北经贸大学[公办]",
    "major": "土地资源管理",
    "direction": "",
@@ -4997,6 +5063,7 @@
   {
    "slot": 67,
    "school": "塔里木大学",
+   "school_display": "塔里木大学（公办）",
    "school_key": "塔里木大学[公办]",
    "major": "电机电器智能化",
    "direction": "",
@@ -5172,6 +5239,7 @@
   {
    "slot": 68,
    "school": "北京体育大学",
+   "school_display": "北京体育大学（公办）",
    "school_key": "北京体育大学[公办]",
    "major": "休闲体育",
    "direction": "中外合作办学",
@@ -5232,6 +5300,7 @@
   {
    "slot": 69,
    "school": "中南林业科技大学",
+   "school_display": "中南林业科技大学（公办）",
    "school_key": "中南林业科技大学[公办]",
    "major": "建筑学",
    "direction": "",
@@ -5292,6 +5361,7 @@
   {
    "slot": 70,
    "school": "湖南工业大学",
+   "school_display": "湖南工业大学（公办）",
    "school_key": "湖南工业大学(株洲市)[公办]",
    "major": "智能建造",
    "direction": "",
@@ -5381,6 +5451,7 @@
   {
    "slot": 71,
    "school": "河北水利电力学院",
+   "school_display": "河北水利电力学院（公办）",
    "school_key": "河北水利电力学院[公办]",
    "major": "自动化",
    "direction": "",
@@ -5410,6 +5481,7 @@
   {
    "slot": 72,
    "school": "福建商学院",
+   "school_display": "福建商学院（公办）",
    "school_key": "福建商学院[公办]",
    "major": "跨境电子商务",
    "direction": "",
@@ -5439,6 +5511,7 @@
   {
    "slot": 73,
    "school": "河北农业大学",
+   "school_display": "河北农业大学（保定校区）（公办）",
    "school_key": "河北农业大学(保定校区)[公办]",
    "major": "机械设计制造及其自动化",
    "direction": "中外合作办学",
@@ -5469,6 +5542,7 @@
   {
    "slot": 74,
    "school": "河北水利电力学院",
+   "school_display": "河北水利电力学院（公办）",
    "school_key": "河北水利电力学院[公办]",
    "major": "机械设计制造及其自动化",
    "direction": "",
@@ -5498,6 +5572,7 @@
   {
    "slot": 75,
    "school": "海南师范大学",
+   "school_display": "海南师范大学（公办）",
    "school_key": "海南师范大学(海口市)[公办]",
    "major": "历史学",
    "direction": "",
@@ -5587,6 +5662,7 @@
   {
    "slot": 76,
    "school": "河北水利电力学院",
+   "school_display": "河北水利电力学院（公办）",
    "school_key": "河北水利电力学院[公办]",
    "major": "电子信息工程",
    "direction": "",
@@ -5616,6 +5692,7 @@
   {
    "slot": 77,
    "school": "山东石油化工学院",
+   "school_display": "山东石油化工学院（公办）",
    "school_key": "山东石油化工学院(东营市)[公办]",
    "major": "环境工程",
    "direction": "",
@@ -5643,6 +5720,7 @@
   {
    "slot": 78,
    "school": "塔里木大学",
+   "school_display": "塔里木大学（公办）",
    "school_key": "塔里木大学[公办]",
    "major": "农业机械化及其自动化",
    "direction": "",
@@ -5818,6 +5896,7 @@
   {
    "slot": 79,
    "school": "河北水利电力学院",
+   "school_display": "河北水利电力学院（公办）",
    "school_key": "河北水利电力学院[公办]",
    "major": "机械电子工程",
    "direction": "",
@@ -5847,6 +5926,7 @@
   {
    "slot": 80,
    "school": "中原工学院",
+   "school_display": "中原工学院（公办）",
    "school_key": "中原工学院(郑州市)[公办]",
    "major": "轻化工程",
    "direction": "",
@@ -5877,6 +5957,7 @@
   {
    "slot": 81,
    "school": "唐山学院",
+   "school_display": "唐山学院（公办）",
    "school_key": "唐山学院[公办]",
    "major": "智能制造工程",
    "direction": "",
@@ -5992,6 +6073,7 @@
   {
    "slot": 82,
    "school": "北华航天工业学院",
+   "school_display": "北华航天工业学院（公办）",
    "school_key": "北华航天工业学院(廊坊市)[公办]",
    "major": "通信工程",
    "direction": "中外合作办学",
@@ -6051,6 +6133,7 @@
   {
    "slot": 83,
    "school": "淮北师范大学",
+   "school_display": "淮北师范大学（公办）",
    "school_key": "淮北师范大学[公办]",
    "major": "环境生态工程",
    "direction": "",
@@ -6111,6 +6194,7 @@
   {
    "slot": 84,
    "school": "新疆师范大学",
+   "school_display": "新疆师范大学（公办）",
    "school_key": "新疆师范大学[公办]",
    "major": "应用统计学",
    "direction": "",
@@ -6170,6 +6254,7 @@
   {
    "slot": 85,
    "school": "黑龙江八一农垦大学",
+   "school_display": "黑龙江八一农垦大学（公办）",
    "school_key": "黑龙江八一农垦大学(大庆市)[公办]",
    "major": "动植物检疫",
    "direction": "",
@@ -6229,6 +6314,7 @@
   {
    "slot": 86,
    "school": "内蒙古农业大学",
+   "school_display": "内蒙古农业大学（公办）",
    "school_key": "内蒙古农业大学[公办]",
    "major": "给排水科学与工程",
    "direction": "",
@@ -6288,6 +6374,7 @@
   {
    "slot": 87,
    "school": "河北北方学院",
+   "school_display": "河北北方学院（公办）",
    "school_key": "河北北方学院[公办]",
    "major": "护理学",
    "direction": "",
@@ -6405,6 +6492,7 @@
   {
    "slot": 88,
    "school": "咸阳师范学院",
+   "school_display": "咸阳师范学院（公办）",
    "school_key": "咸阳师范学院[公办]",
    "major": "小学教育",
    "direction": "",
@@ -6522,6 +6610,7 @@
   {
    "slot": 89,
    "school": "吕梁学院",
+   "school_display": "吕梁学院（公办）",
    "school_key": "吕梁学院[公办]",
    "major": "软件工程",
    "direction": "",
@@ -6551,6 +6640,7 @@
   {
    "slot": 90,
    "school": "新疆财经大学",
+   "school_display": "新疆财经大学（公办）",
    "school_key": "新疆财经大学(乌鲁木齐市)[公办]",
    "major": "国际经济与贸易",
    "direction": "",
@@ -6580,6 +6670,7 @@
   {
    "slot": 91,
    "school": "太原学院",
+   "school_display": "太原学院（公办）",
    "school_key": "太原学院[公办]",
    "major": "酒店管理",
    "direction": "",
@@ -6669,6 +6760,7 @@
   {
    "slot": 92,
    "school": "河南农业大学",
+   "school_display": "河南农业大学（公办）",
    "school_key": "河南农业大学(郑州市)[公办]",
    "major": "动物科学",
    "direction": "中外合作办学",
@@ -6815,6 +6907,7 @@
   {
    "slot": 93,
    "school": "湖南科技学院",
+   "school_display": "湖南科技学院（公办）",
    "school_key": "湖南科技学院(永州市)[公办]",
    "major": "土木工程",
    "direction": "",
@@ -6875,6 +6968,7 @@
   {
    "slot": 94,
    "school": "塔里木大学",
+   "school_display": "塔里木大学（公办）",
    "school_key": "塔里木大学[公办]",
    "major": "土木工程",
    "direction": "",
@@ -7051,6 +7145,7 @@
   {
    "slot": 95,
    "school": "新疆第二医学院",
+   "school_display": "新疆第二医学院（公办）",
    "school_key": "新疆第二医学院(克拉玛依市)[公办]",
    "major": "预防医学",
    "direction": "",
@@ -7111,6 +7206,7 @@
   {
    "slot": 96,
    "school": "山东工商学院",
+   "school_display": "山东工商学院（公办）",
    "school_key": "山东工商学院(烟台市)[公办]",
    "major": "会计学",
    "direction": "中外合作办学＋与美国莫瑞州立大学合作",

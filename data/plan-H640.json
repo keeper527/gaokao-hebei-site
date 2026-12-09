@@ -36,6 +36,7 @@
   {
    "slot": 1,
    "school": "南开大学",
+   "school_display": "南开大学（公办）",
    "school_key": "南开大学[公办]",
    "major": "历史学类",
    "direction": "",
@@ -63,6 +64,7 @@
   {
    "slot": 2,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "工商管理类",
    "direction": "会计学院",
@@ -120,6 +122,7 @@
   {
    "slot": 3,
    "school": "西安交通大学",
+   "school_display": "西安交通大学（公办）",
    "school_key": "西安交通大学[公办]",
    "major": "法学试验班",
    "direction": "",
@@ -175,6 +178,7 @@
   {
    "slot": 4,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "汉语言文学",
    "direction": "广州",
@@ -259,6 +263,7 @@
   {
    "slot": 5,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "经济学类",
    "direction": "珠海",
@@ -345,6 +350,7 @@
   {
    "slot": 6,
    "school": "同济大学",
+   "school_display": "同济大学（公办）",
    "school_key": "同济大学[公办]",
    "major": "人文科学试验班",
    "direction": "",
@@ -402,6 +408,7 @@
   {
    "slot": 7,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "法学类",
    "direction": "",
@@ -459,6 +466,7 @@
   {
    "slot": 8,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "法学",
    "direction": "",
@@ -484,6 +492,7 @@
   {
    "slot": 9,
    "school": "对外经济贸易大学",
+   "school_display": "对外经济贸易大学（公办）",
    "school_key": "对外经济贸易大学[公办]",
    "major": "国际经济与贸易",
    "direction": "国际组织人才基地班",
@@ -570,6 +579,7 @@
   {
    "slot": 10,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "历史学",
    "direction": "广州",
@@ -656,6 +666,7 @@
   {
    "slot": 11,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "人文科学试验班",
    "direction": "",
@@ -771,6 +782,7 @@
   {
    "slot": 12,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "财政学类",
    "direction": "",
@@ -828,6 +840,7 @@
   {
    "slot": 13,
    "school": "上海财经大学",
+   "school_display": "上海财经大学（公办）",
    "school_key": "上海财经大学[公办]",
    "major": "财政学类",
    "direction": "",
@@ -885,6 +898,7 @@
   {
    "slot": 14,
    "school": "中国政法大学",
+   "school_display": "中国政法大学（公办）",
    "school_key": "中国政法大学[公办]",
    "major": "政治学与行政学",
    "direction": "",
@@ -942,6 +956,7 @@
   {
    "slot": 15,
    "school": "北京外国语大学",
+   "school_display": "北京外国语大学（公办）",
    "school_key": "北京外国语大学[公办]",
    "major": "翻译",
    "direction": "外交外事高级翻译",
@@ -999,6 +1014,7 @@
   {
    "slot": 16,
    "school": "西安交通大学",
+   "school_display": "西安交通大学（公办）",
    "school_key": "西安交通大学[公办]",
    "major": "文科试验班类",
    "direction": "",
@@ -1056,6 +1072,7 @@
   {
    "slot": 17,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "哲学类",
    "direction": "广州",
@@ -1142,6 +1159,7 @@
   {
    "slot": 18,
    "school": "北京理工大学",
+   "school_display": "北京理工大学（公办）",
    "school_key": "北京理工大学[公办]",
    "major": "社会科学试验班",
    "direction": "人文社科方向",
@@ -1257,6 +1275,7 @@
   {
    "slot": 19,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "中国语言文学类",
    "direction": "",
@@ -1314,6 +1333,7 @@
   {
    "slot": 20,
    "school": "中国政法大学",
+   "school_display": "中国政法大学（公办）",
    "school_key": "中国政法大学[公办]",
    "major": "国际商务",
    "direction": "涉外法商人才培养实验班",
@@ -1371,6 +1391,7 @@
   {
    "slot": 21,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "法学",
    "direction": "含与会计学双学位、与工管双学位等4个专业",
@@ -1426,6 +1447,7 @@
   {
    "slot": 22,
    "school": "上海财经大学",
+   "school_display": "上海财经大学（公办）",
    "school_key": "上海财经大学[公办]",
    "major": "财务管理",
    "direction": "智能化",
@@ -1483,6 +1505,7 @@
   {
    "slot": 23,
    "school": "北京师范大学",
+   "school_display": "北京师范大学（珠海校区）（公办）",
    "school_key": "北京师范大学(珠海校区)[公办]",
    "major": "人文科学试验班",
    "direction": "",
@@ -1625,6 +1648,7 @@
   {
    "slot": 24,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "经济学类",
    "direction": "澄明书院",
@@ -1682,6 +1706,7 @@
   {
    "slot": 25,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "金融学",
    "direction": "北京外国语大学英语专业联培",
@@ -1739,6 +1764,7 @@
   {
    "slot": 26,
    "school": "华东师范大学",
+   "school_display": "华东师范大学（公办）",
    "school_key": "华东师范大学[公办]",
    "major": "金融学",
    "direction": "双学位",
@@ -1852,6 +1878,7 @@
   {
    "slot": 27,
    "school": "华东师范大学",
+   "school_display": "华东师范大学（公办）",
    "school_key": "华东师范大学[公办]",
    "major": "新闻传播学类",
    "direction": "",
@@ -1967,6 +1994,7 @@
   {
    "slot": 28,
    "school": "北京外国语大学",
+   "school_display": "北京外国语大学（公办）",
    "school_key": "北京外国语大学[公办]",
    "major": "英语",
    "direction": "",
@@ -2024,6 +2052,7 @@
   {
    "slot": 29,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "法学",
    "direction": "卓越法律班",
@@ -2110,6 +2139,7 @@
   {
    "slot": 30,
    "school": "华东师范大学",
+   "school_display": "华东师范大学（公办）",
    "school_key": "华东师范大学[公办]",
    "major": "金融学类",
    "direction": "",
@@ -2223,6 +2253,7 @@
   {
    "slot": 31,
    "school": "对外经济贸易大学",
+   "school_display": "对外经济贸易大学（公办）",
    "school_key": "对外经济贸易大学[公办]",
    "major": "金融学类",
    "direction": "",
@@ -2307,6 +2338,7 @@
   {
    "slot": 32,
    "school": "上海财经大学",
+   "school_display": "上海财经大学（公办）",
    "school_key": "上海财经大学[公办]",
    "major": "法学",
    "direction": "涉外法治实验班、财经法治卓越班",
@@ -2364,6 +2396,7 @@
   {
    "slot": 33,
    "school": "华中科技大学",
+   "school_display": "华中科技大学（公办）",
    "school_key": "华中科技大学[公办]",
    "major": "经济学类",
    "direction": "",
@@ -2537,6 +2570,7 @@
   {
    "slot": 34,
    "school": "对外经济贸易大学",
+   "school_display": "对外经济贸易大学（公办）",
    "school_key": "对外经济贸易大学[公办]",
    "major": "经济学类",
    "direction": "分流时专业任选",
@@ -2621,6 +2655,7 @@
   {
    "slot": 35,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "公共管理类",
    "direction": "",
@@ -2705,6 +2740,7 @@
   {
    "slot": 36,
    "school": "西南政法大学",
+   "school_display": "西南政法大学（公办）",
    "school_key": "西南政法大学(重庆市)[公办]",
    "major": "法学",
    "direction": "法律审计拔尖班",
@@ -2760,6 +2796,7 @@
   {
    "slot": 37,
    "school": "广州中医药大学",
+   "school_display": "广州中医药大学（公办）",
    "school_key": "广州中医药大学[公办]",
    "major": "中医学",
    "direction": "5+3一体化",
@@ -2844,6 +2881,7 @@
   {
    "slot": 38,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "外国语言文学类",
    "direction": "含双学士学位项目、外语加财会等实验班选拔",
@@ -2959,6 +2997,7 @@
   {
    "slot": 39,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "法学",
    "direction": "",
@@ -2986,6 +3025,7 @@
   {
    "slot": 40,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "人文科学试验班",
    "direction": "匡亚明班，双学士学位",
@@ -3101,6 +3141,7 @@
   {
    "slot": 41,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "社会学类",
    "direction": "",
@@ -3216,6 +3257,7 @@
   {
    "slot": 42,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "法学",
    "direction": "",
@@ -3331,6 +3373,7 @@
   {
    "slot": 43,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "经济与贸易类",
    "direction": "",
@@ -3388,6 +3431,7 @@
   {
    "slot": 44,
    "school": "中国社会科学院大学",
+   "school_display": "中国社会科学院大学（公办）",
    "school_key": "中国社会科学院大学[公办]",
    "major": "法学",
    "direction": "",
@@ -3445,6 +3489,7 @@
   {
    "slot": 45,
    "school": "东南大学",
+   "school_display": "东南大学（公办）",
    "school_key": "东南大学[公办]",
    "major": "文科试验班类",
    "direction": "郭秉文班",
@@ -3502,6 +3547,7 @@
   {
    "slot": 46,
    "school": "华中科技大学",
+   "school_display": "华中科技大学（公办）",
    "school_key": "华中科技大学[公办]",
    "major": "中国语言文学类",
    "direction": "",
@@ -3675,6 +3721,7 @@
   {
    "slot": 47,
    "school": "中国社会科学院大学",
+   "school_display": "中国社会科学院大学（公办）",
    "school_key": "中国社会科学院大学[公办]",
    "major": "思想政治教育",
    "direction": "",
@@ -3733,6 +3780,7 @@
   {
    "slot": 48,
    "school": "北京理工大学",
+   "school_display": "北京理工大学（公办）",
    "school_key": "北京理工大学[公办]",
    "major": "社会科学试验班",
    "direction": "管理与经济方向",
@@ -3846,6 +3894,7 @@
   {
    "slot": 49,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "经济学类",
    "direction": "",
@@ -3903,6 +3952,7 @@
   {
    "slot": 50,
    "school": "中南财经政法大学",
+   "school_display": "中南财经政法大学（公办）",
    "school_key": "中南财经政法大学[公办]",
    "major": "法学类",
    "direction": "",
@@ -3989,6 +4039,7 @@
   {
    "slot": 51,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "哲学",
    "direction": "匡亚明班，拔尖学生培养基地",
@@ -4105,6 +4156,7 @@
   {
    "slot": 52,
    "school": "中央财经大学",
+   "school_display": "中央财经大学（公办）",
    "school_key": "中央财经大学[公办]",
    "major": "工商管理类",
    "direction": "商学院",
@@ -4163,6 +4215,7 @@
   {
    "slot": 53,
    "school": "中国政法大学",
+   "school_display": "中国政法大学（公办）",
    "school_key": "中国政法大学[公办]",
    "major": "汉语言文学",
    "direction": "",
@@ -4221,6 +4274,7 @@
   {
    "slot": 54,
    "school": "苏州大学",
+   "school_display": "苏州大学（公办）",
    "school_key": "苏州大学[公办]",
    "major": "法学",
    "direction": "",
@@ -4366,6 +4420,7 @@
   {
    "slot": 55,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "考古学",
    "direction": "匡亚明班，拔尖学生培养基地",
@@ -4482,6 +4537,7 @@
   {
    "slot": 56,
    "school": "北京外国语大学",
+   "school_display": "北京外国语大学（公办）",
    "school_key": "北京外国语大学[公办]",
    "major": "外交学",
    "direction": "",
@@ -4540,6 +4596,7 @@
   {
    "slot": 57,
    "school": "重庆大学",
+   "school_display": "重庆大学（公办）",
    "school_key": "重庆大学[公办]",
    "major": "汉语言文学",
    "direction": "博雅类，含中文、历史、哲学专业",
@@ -4568,6 +4625,7 @@
   {
    "slot": 58,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "工商管理类",
    "direction": "",
@@ -4626,6 +4684,7 @@
   {
    "slot": 59,
    "school": "中国社会科学院大学",
+   "school_display": "中国社会科学院大学（公办）",
    "school_key": "中国社会科学院大学[公办]",
    "major": "社会学",
    "direction": "",
@@ -4683,6 +4742,7 @@
   {
    "slot": 60,
    "school": "北京外国语大学",
+   "school_display": "北京外国语大学（公办）",
    "school_key": "北京外国语大学[公办]",
    "major": "英语",
    "direction": "国别与区域研究",
@@ -4741,6 +4801,7 @@
   {
    "slot": 61,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "金融学",
    "direction": "",
@@ -4769,6 +4830,7 @@
   {
    "slot": 62,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "汉语言文学",
    "direction": "",
@@ -4797,6 +4859,7 @@
   {
    "slot": 63,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "政治学类",
    "direction": "",
@@ -4855,6 +4918,7 @@
   {
    "slot": 64,
    "school": "中国传媒大学",
+   "school_display": "中国传媒大学（公办）",
    "school_key": "中国传媒大学[公办]",
    "major": "网络与新媒体",
    "direction": "智能融媒体运营方向",
@@ -4913,6 +4977,7 @@
   {
    "slot": 65,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "经济学类",
    "direction": "",
@@ -4941,6 +5006,7 @@
   {
    "slot": 66,
    "school": "北京外国语大学",
+   "school_display": "北京外国语大学（公办）",
    "school_key": "北京外国语大学[公办]",
    "major": "英语",
    "direction": "外语教育",
@@ -4999,6 +5065,7 @@
   {
    "slot": 67,
    "school": "中国政法大学",
+   "school_display": "中国政法大学（公办）",
    "school_key": "中国政法大学[公办]",
    "major": "社会学",
    "direction": "",
@@ -5057,6 +5124,7 @@
   {
    "slot": 68,
    "school": "上海财经大学",
+   "school_display": "上海财经大学（公办）",
    "school_key": "上海财经大学[公办]",
    "major": "公共管理类",
    "direction": "",
@@ -5115,6 +5183,7 @@
   {
    "slot": 69,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "考古学",
    "direction": "",
@@ -5231,6 +5300,7 @@
   {
    "slot": 70,
    "school": "中南财经政法大学",
+   "school_display": "中南财经政法大学（公办）",
    "school_key": "中南财经政法大学[公办]",
    "major": "经济管理试验班",
    "direction": "",
@@ -5318,6 +5388,7 @@
   {
    "slot": 71,
    "school": "中国人民大学",
+   "school_display": "中国人民大学（苏州校区）（公办）",
    "school_key": "中国人民大学(苏州校区)[公办]",
    "major": "人力资源管理",
    "direction": "中外合作办学",
@@ -5405,6 +5476,7 @@
   {
    "slot": 72,
    "school": "南京师范大学",
+   "school_display": "南京师范大学（公办）",
    "school_key": "南京师范大学[公办]",
    "major": "法学",
    "direction": "",
@@ -5521,6 +5593,7 @@
   {
    "slot": 73,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "经济学类",
    "direction": "",
@@ -5637,6 +5710,7 @@
   {
    "slot": 74,
    "school": "中南大学",
+   "school_display": "中南大学（公办）",
    "school_key": "中南大学[公办]",
    "major": "金融学类",
    "direction": "经济管理类",
@@ -5753,6 +5827,7 @@
   {
    "slot": 75,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "传播学",
    "direction": "",
@@ -5869,6 +5944,7 @@
   {
    "slot": 76,
    "school": "中南大学",
+   "school_display": "中南大学（公办）",
    "school_key": "中南大学[公办]",
    "major": "中国语言文学类",
    "direction": "",
@@ -5985,6 +6061,7 @@
   {
    "slot": 77,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "社会学类",
    "direction": "",
@@ -6101,6 +6178,7 @@
   {
    "slot": 78,
    "school": "华中师范大学",
+   "school_display": "华中师范大学（公办）",
    "school_key": "华中师范大学[公办]",
    "major": "中国语言文学类",
    "direction": "",
@@ -6217,6 +6295,7 @@
   {
    "slot": 79,
    "school": "中国海洋大学",
+   "school_display": "中国海洋大学（公办）",
    "school_key": "中国海洋大学(青岛市)[公办]",
    "major": "汉语言文学",
    "direction": "",
@@ -6333,6 +6412,7 @@
   {
    "slot": 80,
    "school": "华中科技大学",
+   "school_display": "华中科技大学（公办）",
    "school_key": "华中科技大学[公办]",
    "major": "外国语言文学类",
    "direction": "",
@@ -6507,6 +6587,7 @@
   {
    "slot": 81,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "经济学类",
    "direction": "",
@@ -6594,6 +6675,7 @@
   {
    "slot": 82,
    "school": "苏州大学",
+   "school_display": "苏州大学（公办）",
    "school_key": "苏州大学[公办]",
    "major": "汉语言文学",
    "direction": "师范",
@@ -6739,6 +6821,7 @@
   {
    "slot": 83,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "英语",
    "direction": "",
@@ -6855,6 +6938,7 @@
   {
    "slot": 84,
    "school": "暨南大学",
+   "school_display": "暨南大学（公办）",
    "school_key": "暨南大学[公办]",
    "major": "法学",
    "direction": "",
@@ -6913,6 +6997,7 @@
   {
    "slot": 85,
    "school": "陕西师范大学",
+   "school_display": "陕西师范大学（公办）",
    "school_key": "陕西师范大学[公办]",
    "major": "中国语言文学类",
    "direction": "",
@@ -7029,6 +7114,7 @@
   {
    "slot": 86,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "农村区域发展",
    "direction": "",
@@ -7145,6 +7231,7 @@
   {
    "slot": 87,
    "school": "东南大学",
+   "school_display": "东南大学（公办）",
    "school_key": "东南大学[公办]",
    "major": "劳动与社会保障",
    "direction": "",
@@ -7203,6 +7290,7 @@
   {
    "slot": 88,
    "school": "东北财经大学",
+   "school_display": "东北财经大学（公办）",
    "school_key": "东北财经大学(大连市)[公办]",
    "major": "会计学",
    "direction": "国际会计方向",
@@ -7290,6 +7378,7 @@
   {
    "slot": 89,
    "school": "华中师范大学",
+   "school_display": "华中师范大学（公办）",
    "school_key": "华中师范大学[公办]",
    "major": "法学类",
    "direction": "",
@@ -7406,6 +7495,7 @@
   {
    "slot": 90,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "社会学类",
    "direction": "",
@@ -7522,6 +7612,7 @@
   {
    "slot": 91,
    "school": "中国人民大学",
+   "school_display": "中国人民大学（苏州校区）（公办）",
    "school_key": "中国人民大学(苏州校区)[公办]",
    "major": "金融学",
    "direction": "中外合作办学",
@@ -7608,6 +7699,7 @@
   {
    "slot": 92,
    "school": "西南财经大学",
+   "school_display": "西南财经大学（公办）",
    "school_key": "西南财经大学[公办]",
    "major": "法学",
    "direction": "法学与金融学双学位",
@@ -7665,6 +7757,7 @@
   {
    "slot": 93,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "法学类",
    "direction": "",
@@ -7751,6 +7844,7 @@
   {
    "slot": 94,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "汉语言文学",
    "direction": "",
@@ -7866,6 +7960,7 @@
   {
    "slot": 95,
    "school": "山东大学威海分校",
+   "school_display": "山东大学威海分校（公办）",
    "school_key": "山东大学威海分校[公办]",
    "major": "法学类",
    "direction": "",
@@ -7891,6 +7986,7 @@
   {
    "slot": 96,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "人文科学试验班",
    "direction": "中文与新闻传播",

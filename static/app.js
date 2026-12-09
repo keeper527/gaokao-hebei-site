@@ -471,7 +471,7 @@
     }).join("");
     return '<tr class="detail-row" data-detail="' + esc(r.slot) + '" hidden>' +
       '<td colspan="10"><div class="charter-detail">' +
-      "<p class=\"hint\">第 " + esc(r.slot) + " 条 · " + esc(r.school) + " · 命中 <strong>" +
+      "<p class=\"hint\">第 " + esc(r.slot) + " 条 · " + esc(r.school_display || r.school) + " · 命中 <strong>" +
       items.length + "</strong> 条硬性限制条款（逐字引用，未改写）：</p><ul>" + lis + "</ul>" +
       "</div></td></tr>";
   }
@@ -483,7 +483,7 @@
     var shown = rows.filter(function (r) {
       if (state.layer && r.risk_layer !== state.layer) return false;
       if (!text) return true;
-      var hay = (r.school || "") + " " + (r.major || "") + " " + (r.direction || "");
+      var hay = (r.school_display || r.school || "") + " " + (r.school || "") + " " + (r.major || "") + " " + (r.direction || "");
       return hay.indexOf(text) >= 0;
     });
 
@@ -502,7 +502,7 @@
       return "<tr" + (hasItems ? ' class="expandable" data-slot="' + esc(r.slot) + '"' : "") + ">" +
         '<td class="num">' + esc(r.slot) + "</td>" +
         '<td><span class="tag ' + esc(r.risk_layer) + '">' + esc(LAYER_CN[r.risk_layer] || r.risk_layer) + "</span></td>" +
-        "<td>" + esc(r.school) + "</td>" +
+        "<td>" + esc(r.school_display || r.school) + "</td>" +
         "<td>" + esc(r.major) + (r.direction ? '<span class="note">（' + esc(r.direction) + "）</span>" : "") +
           (r.major_pref ? ' <span class="tag pref">★' + esc(r.major_pref.term) +
             "（权重 " + esc(r.major_pref.weight) + "）</span>" : "") + "</td>" +

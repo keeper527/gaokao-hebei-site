@@ -63,6 +63,7 @@
   {
    "slot": 1,
    "school": "辽宁理工学院",
+   "school_display": "辽宁理工学院（民办）",
    "school_key": "辽宁理工学院(锦州市)[民办]",
    "major": "电气工程与智能控制",
    "direction": "",
@@ -92,6 +93,7 @@
   {
    "slot": 2,
    "school": "黑龙江工程学院昆仑旅游学院",
+   "school_display": "黑龙江工程学院昆仑旅游学院（独立学院）",
    "school_key": "黑龙江工程学院昆仑旅游学院[独立学院]",
    "major": "数字媒体技术",
    "direction": "",
@@ -151,6 +153,7 @@
   {
    "slot": 3,
    "school": "河北科技学院",
+   "school_display": "河北科技学院（民办）",
    "school_key": "河北科技学院[民办]",
    "major": "物联网工程",
    "direction": "",
@@ -180,6 +183,7 @@
   {
    "slot": 4,
    "school": "河北外国语学院",
+   "school_display": "河北外国语学院（民办）",
    "school_key": "河北外国语学院(石家庄市)[民办]",
    "major": "土木工程",
    "direction": "",
@@ -209,6 +213,7 @@
   {
    "slot": 5,
    "school": "银川能源学院",
+   "school_display": "银川能源学院（民办）",
    "school_key": "银川能源学院[民办]",
    "major": "能源与动力工程",
    "direction": "",
@@ -238,6 +243,7 @@
   {
    "slot": 6,
    "school": "三亚学院",
+   "school_display": "三亚学院（民办）",
    "school_key": "三亚学院[民办]",
    "major": "医学检验技术",
    "direction": "",
@@ -326,6 +332,7 @@
   {
    "slot": 7,
    "school": "丽江文化旅游学院",
+   "school_display": "丽江文化旅游学院（民办）",
    "school_key": "丽江文化旅游学院[民办]",
    "major": "人工智能",
    "direction": "",
@@ -355,6 +362,7 @@
   {
    "slot": 8,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "人力资源管理",
    "direction": "",
@@ -444,6 +452,7 @@
   {
    "slot": 9,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "国际经济与贸易",
    "direction": "",
@@ -533,6 +542,7 @@
   {
    "slot": 10,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "土地资源管理",
    "direction": "",
@@ -622,6 +632,7 @@
   {
    "slot": 11,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "工程管理",
    "direction": "",
@@ -711,6 +722,7 @@
   {
    "slot": 12,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "工程造价",
    "direction": "",
@@ -800,6 +812,7 @@
   {
    "slot": 13,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "数据科学与大数据技术",
    "direction": "",
@@ -889,6 +902,7 @@
   {
    "slot": 14,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "物联网工程",
    "direction": "",
@@ -978,6 +992,7 @@
   {
    "slot": 15,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "电子商务及法律",
    "direction": "",
@@ -1067,6 +1082,7 @@
   {
    "slot": 16,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "金融工程",
    "direction": "",
@@ -1156,6 +1172,7 @@
   {
    "slot": 17,
    "school": "河北外国语学院",
+   "school_display": "河北外国语学院（民办）",
    "school_key": "河北外国语学院(石家庄市)[民办]",
    "major": "俄语",
    "direction": "",
@@ -1185,6 +1202,7 @@
   {
    "slot": 18,
    "school": "河北外国语学院",
+   "school_display": "河北外国语学院（民办）",
    "school_key": "河北外国语学院(石家庄市)[民办]",
    "major": "朝鲜语",
    "direction": "",
@@ -1214,6 +1232,7 @@
   {
    "slot": 19,
    "school": "河北科技学院",
+   "school_display": "河北科技学院（民办）",
    "school_key": "河北科技学院[民办]",
    "major": "交通工程",
    "direction": "",
@@ -1243,6 +1262,7 @@
   {
    "slot": 20,
    "school": "河北科技学院",
+   "school_display": "河北科技学院（民办）",
    "school_key": "河北科技学院[民办]",
    "major": "智能车辆工程",
    "direction": "",
@@ -1272,6 +1292,7 @@
   {
    "slot": 21,
    "school": "河北科技学院",
+   "school_display": "河北科技学院（民办）",
    "school_key": "河北科技学院[民办]",
    "major": "电子商务",
    "direction": "",
@@ -1301,6 +1322,7 @@
   {
    "slot": 22,
    "school": "燕京理工学院",
+   "school_display": "燕京理工学院（民办）",
    "school_key": "燕京理工学院(燕郊)[民办]",
    "major": "广播电视编导",
    "direction": "",
@@ -1360,6 +1382,7 @@
   {
    "slot": 23,
    "school": "燕京理工学院",
+   "school_display": "燕京理工学院（民办）",
    "school_key": "燕京理工学院(燕郊)[民办]",
    "major": "影视技术",
    "direction": "",
@@ -1419,6 +1442,7 @@
   {
    "slot": 24,
    "school": "燕京理工学院",
+   "school_display": "燕京理工学院（民办）",
    "school_key": "燕京理工学院(燕郊)[民办]",
    "major": "戏剧影视文学",
    "direction": "",
@@ -1478,6 +1502,7 @@
   {
    "slot": 25,
    "school": "黑龙江外国语学院",
+   "school_display": "黑龙江外国语学院（民办）",
    "school_key": "黑龙江外国语学院[民办]",
    "major": "数字媒体技术",
    "direction": "",
@@ -1507,6 +1532,7 @@
   {
    "slot": 26,
    "school": "西安翻译学院",
+   "school_display": "西安翻译学院（民办）",
    "school_key": "西安翻译学院[民办]",
    "major": "创业管理",
    "direction": "",
@@ -1534,6 +1560,7 @@
   {
    "slot": 27,
    "school": "丽江文化旅游学院",
+   "school_display": "丽江文化旅游学院（民办）",
    "school_key": "丽江文化旅游学院[民办]",
    "major": "药学",
    "direction": "",
@@ -1559,6 +1586,7 @@
   {
    "slot": 28,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "供应链管理",
    "direction": "",
@@ -1645,6 +1673,7 @@
   {
    "slot": 29,
    "school": "内蒙古鸿德文理学院",
+   "school_display": "内蒙古鸿德文理学院（民办）",
    "school_key": "内蒙古鸿德文理学院[民办]",
    "major": "广播电视学",
    "direction": "",
@@ -1729,6 +1758,7 @@
   {
    "slot": 30,
    "school": "北京工业大学耿丹学院",
+   "school_display": "北京工业大学耿丹学院（独立学院）",
    "school_key": "北京工业大学耿丹学院[独立学院]",
    "major": "工业设计",
    "direction": "智能装备与交互",
@@ -1786,6 +1816,7 @@
   {
    "slot": 31,
    "school": "南宁师范大学",
+   "school_display": "南宁师范大学（公办）",
    "school_key": "南宁师范大学(南宁市)[公办]",
    "major": "应用化学",
    "direction": "中外合作办学",
@@ -1899,6 +1930,7 @@
   {
    "slot": 32,
    "school": "吉林动画学院",
+   "school_display": "吉林动画学院（民办）",
    "school_key": "吉林动画学院[民办]",
    "major": "广播电视编导",
    "direction": "",
@@ -1983,6 +2015,7 @@
   {
    "slot": 33,
    "school": "哈尔滨信息工程学院",
+   "school_display": "哈尔滨信息工程学院（民办）",
    "school_key": "哈尔滨信息工程学院[民办]",
    "major": "数字媒体技术",
    "direction": "",
@@ -2038,6 +2071,7 @@
   {
    "slot": 34,
    "school": "哈尔滨华德学院",
+   "school_display": "哈尔滨华德学院（民办）",
    "school_key": "哈尔滨华德学院[民办]",
    "major": "智能制造工程",
    "direction": "数字化工厂规划运维",
@@ -2065,6 +2099,7 @@
   {
    "slot": 35,
    "school": "哈尔滨石油学院",
+   "school_display": "哈尔滨石油学院（民办）",
    "school_key": "哈尔滨石油学院[民办]",
    "major": "过程装备与控制工程",
    "direction": "英才班",
@@ -2120,6 +2155,7 @@
   {
    "slot": 36,
    "school": "哈尔滨远东理工学院",
+   "school_display": "哈尔滨远东理工学院（民办）",
    "school_key": "哈尔滨远东理工学院[民办]",
    "major": "机械电子工程",
    "direction": "",
@@ -2175,6 +2211,7 @@
   {
    "slot": 37,
    "school": "大连工程学院",
+   "school_display": "大连工程学院（民办）",
    "school_key": "大连工程学院[民办]",
    "major": "信息管理与信息系统",
    "direction": "",
@@ -2200,6 +2237,7 @@
   {
    "slot": 38,
    "school": "大连工程学院",
+   "school_display": "大连工程学院（民办）",
    "school_key": "大连工程学院[民办]",
    "major": "建筑学",
    "direction": "",
@@ -2225,6 +2263,7 @@
   {
    "slot": 39,
    "school": "大连工程学院",
+   "school_display": "大连工程学院（民办）",
    "school_key": "大连工程学院[民办]",
    "major": "风景园林",
    "direction": "",
@@ -2250,6 +2289,7 @@
   {
    "slot": 40,
    "school": "大连科技学院",
+   "school_display": "大连科技学院（民办）",
    "school_key": "大连科技学院[民办]",
    "major": "交通工程",
    "direction": "",
@@ -2334,6 +2374,7 @@
   {
    "slot": 41,
    "school": "成都锦城学院",
+   "school_display": "成都锦城学院（民办）",
    "school_key": "成都锦城学院[民办]",
    "major": "数据科学与大数据技术",
    "direction": "中外合作办学",
@@ -2359,6 +2400,7 @@
   {
    "slot": 42,
    "school": "河北外国语学院",
+   "school_display": "河北外国语学院（民办）",
    "school_key": "河北外国语学院(石家庄市)[民办]",
    "major": "酒店管理",
    "direction": "",
@@ -2384,6 +2426,7 @@
   {
    "slot": 43,
    "school": "海口经济学院",
+   "school_display": "海口经济学院（民办）",
    "school_key": "海口经济学院[民办]",
    "major": "会计学",
    "direction": "大数据会计",
@@ -2411,6 +2454,7 @@
   {
    "slot": 44,
    "school": "海口经济学院",
+   "school_display": "海口经济学院（民办）",
    "school_key": "海口经济学院[民办]",
    "major": "经济学类",
    "direction": "",
@@ -2436,6 +2480,7 @@
   {
    "slot": 45,
    "school": "白城师范学院",
+   "school_display": "白城师范学院（公办）",
    "school_key": "白城师范学院[公办]",
    "major": "学前教育",
    "direction": "中外合作办学",
@@ -2549,6 +2594,7 @@
   {
    "slot": 46,
    "school": "辽宁对外经贸学院",
+   "school_display": "辽宁对外经贸学院（民办）",
    "school_key": "辽宁对外经贸学院(大连市)[民办]",
    "major": "数字金融",
    "direction": "",
@@ -2604,6 +2650,7 @@
   {
    "slot": 47,
    "school": "辽宁师范大学海华学院",
+   "school_display": "辽宁师范大学海华学院（独立学院）",
    "school_key": "辽宁师范大学海华学院[独立学院]",
    "major": "智能工程与创意设计",
    "direction": "",
@@ -2688,6 +2735,7 @@
   {
    "slot": 48,
    "school": "银川科技学院",
+   "school_display": "银川科技学院（民办）",
    "school_key": "银川科技学院[民办]",
    "major": "机械电子工程",
    "direction": "",
@@ -2713,6 +2761,7 @@
   {
    "slot": 49,
    "school": "长春建筑学院",
+   "school_display": "长春建筑学院（民办）",
    "school_key": "长春建筑学院[民办]",
    "major": "康复治疗学",
    "direction": "",
@@ -2768,6 +2817,7 @@
   {
    "slot": 50,
    "school": "长春财经学院",
+   "school_display": "长春财经学院（民办）",
    "school_key": "长春财经学院[民办]",
    "major": "统计学",
    "direction": "",
@@ -2793,6 +2843,7 @@
   {
    "slot": 51,
    "school": "黑龙江东方学院",
+   "school_display": "黑龙江东方学院（民办）",
    "school_key": "黑龙江东方学院(哈尔滨市)[民办]",
    "major": "农业智能装备工程",
    "direction": "",
@@ -2818,6 +2869,7 @@
   {
    "slot": 52,
    "school": "齐齐哈尔大学",
+   "school_display": "齐齐哈尔大学（公办）",
    "school_key": "齐齐哈尔大学[公办]",
    "major": "纺织工程",
    "direction": "中外合作办学",
@@ -2962,6 +3014,7 @@
   {
    "slot": 53,
    "school": "三亚学院",
+   "school_display": "三亚学院（民办）",
    "school_key": "三亚学院[民办]",
    "major": "法学",
    "direction": "",
@@ -3046,6 +3099,7 @@
   {
    "slot": 54,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "人工智能",
    "direction": "",
@@ -3132,6 +3186,7 @@
   {
    "slot": 55,
    "school": "保定理工学院",
+   "school_display": "保定理工学院（民办）",
    "school_key": "保定理工学院[民办]",
    "major": "健康服务与管理",
    "direction": "",
@@ -3218,6 +3273,7 @@
   {
    "slot": 56,
    "school": "北京工业大学耿丹学院",
+   "school_display": "北京工业大学耿丹学院（独立学院）",
    "school_key": "北京工业大学耿丹学院[独立学院]",
    "major": "通信工程",
    "direction": "",
@@ -3273,6 +3329,7 @@
   {
    "slot": 57,
    "school": "华南农业大学珠江学院",
+   "school_display": "华南农业大学珠江学院（独立学院）",
    "school_key": "华南农业大学珠江学院[独立学院]",
    "major": "人工智能",
    "direction": "百度创新班",
@@ -3300,6 +3357,7 @@
   {
    "slot": 58,
    "school": "哈尔滨信息工程学院",
+   "school_display": "哈尔滨信息工程学院（民办）",
    "school_key": "哈尔滨信息工程学院[民办]",
    "major": "电气工程与智能控制",
    "direction": "",
@@ -3355,6 +3413,7 @@
   {
    "slot": 59,
    "school": "哈尔滨信息工程学院",
+   "school_display": "哈尔滨信息工程学院（民办）",
    "school_key": "哈尔滨信息工程学院[民办]",
    "major": "自动化",
    "direction": "",
@@ -3410,6 +3469,7 @@
   {
    "slot": 60,
    "school": "哈尔滨华德学院",
+   "school_display": "哈尔滨华德学院（民办）",
    "school_key": "哈尔滨华德学院[民办]",
    "major": "智能装备与系统",
    "direction": "英才班",
@@ -3435,6 +3495,7 @@
   {
    "slot": 61,
    "school": "哈尔滨华德学院",
+   "school_display": "哈尔滨华德学院（民办）",
    "school_key": "哈尔滨华德学院[民办]",
    "major": "机器人工程",
    "direction": "工业机器人系统集成",
@@ -3462,6 +3523,7 @@
   {
    "slot": 62,
    "school": "哈尔滨华德学院",
+   "school_display": "哈尔滨华德学院（民办）",
    "school_key": "哈尔滨华德学院[民办]",
    "major": "汽车服务工程",
    "direction": "智能网联汽车",
@@ -3489,6 +3551,7 @@
   {
    "slot": 63,
    "school": "哈尔滨华德学院",
+   "school_display": "哈尔滨华德学院（民办）",
    "school_key": "哈尔滨华德学院[民办]",
    "major": "自动化",
    "direction": "智能机器人控制",
@@ -3516,6 +3579,7 @@
   {
    "slot": 64,
    "school": "哈尔滨广厦学院",
+   "school_display": "哈尔滨广厦学院（民办）",
    "school_key": "哈尔滨广厦学院[民办]",
    "major": "人工智能",
    "direction": "",
@@ -3541,6 +3605,7 @@
   {
    "slot": 65,
    "school": "哈尔滨石油学院",
+   "school_display": "哈尔滨石油学院（民办）",
    "school_key": "哈尔滨石油学院[民办]",
    "major": "智能科学与技术",
    "direction": "",
@@ -3596,6 +3661,7 @@
   {
    "slot": 66,
    "school": "大连民族大学",
+   "school_display": "大连民族大学（公办）",
    "school_key": "大连民族大学[公办]",
    "major": "生物工程",
    "direction": "中外合作办学",

@@ -36,6 +36,7 @@
   {
    "slot": 1,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "计算机类",
    "direction": "含双学士学位",
@@ -63,6 +64,7 @@
   {
    "slot": 2,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "数学类",
    "direction": "",
@@ -122,6 +124,7 @@
   {
    "slot": 3,
    "school": "北京邮电大学",
+   "school_display": "北京邮电大学（公办）",
    "school_key": "北京邮电大学[公办]",
    "major": "电子信息类",
    "direction": "",
@@ -179,6 +182,7 @@
   {
    "slot": 4,
    "school": "北京邮电大学",
+   "school_display": "北京邮电大学（公办）",
    "school_key": "北京邮电大学[公办]",
    "major": "软件工程",
    "direction": "",
@@ -236,6 +240,7 @@
   {
    "slot": 5,
    "school": "首都医科大学",
+   "school_display": "首都医科大学（公办）",
    "school_key": "首都医科大学[公办]",
    "major": "儿科学",
    "direction": "5+3一体化",
@@ -293,6 +298,7 @@
   {
    "slot": 6,
    "school": "大连理工大学",
+   "school_display": "大连理工大学（公办）",
    "school_key": "大连理工大学[公办]",
    "major": "储能科学与工程",
    "direction": "新工科拔尖班",
@@ -348,6 +354,7 @@
   {
    "slot": 7,
    "school": "大连理工大学",
+   "school_display": "大连理工大学（公办）",
    "school_key": "大连理工大学[公办]",
    "major": "智能制造工程",
    "direction": "创新班",
@@ -403,6 +410,7 @@
   {
    "slot": 8,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "计算机科学与技术",
    "direction": "",
@@ -462,6 +470,7 @@
   {
    "slot": 9,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "人工智能",
    "direction": "",
@@ -521,6 +530,7 @@
   {
    "slot": 10,
    "school": "华中科技大学",
+   "school_display": "华中科技大学（公办）",
    "school_key": "华中科技大学[公办]",
    "major": "临床医学",
    "direction": "",
@@ -694,6 +704,7 @@
   {
    "slot": 11,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "理科试验班",
    "direction": "信息科学",
@@ -807,6 +818,7 @@
   {
    "slot": 12,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "信息工程",
    "direction": "",
@@ -893,6 +905,7 @@
   {
    "slot": 13,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "软件工程",
    "direction": "",
@@ -979,6 +992,7 @@
   {
    "slot": 14,
    "school": "天津医科大学",
+   "school_display": "天津医科大学（公办）",
    "school_key": "天津医科大学[公办]",
    "major": "临床医学",
    "direction": "5+3一体化",
@@ -1036,6 +1050,7 @@
   {
    "slot": 15,
    "school": "同济大学",
+   "school_display": "同济大学（公办）",
    "school_key": "同济大学[公办]",
    "major": "医学试验班",
    "direction": "",
@@ -1093,6 +1108,7 @@
   {
    "slot": 16,
    "school": "同济大学",
+   "school_display": "同济大学（公办）",
    "school_key": "同济大学[公办]",
    "major": "机械类",
    "direction": "中外合作办学",
@@ -1150,6 +1166,7 @@
   {
    "slot": 17,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "临床医学",
    "direction": "5+3一体化",
@@ -1209,6 +1226,7 @@
   {
    "slot": 18,
    "school": "北京师范大学",
+   "school_display": "北京师范大学（公办）",
    "school_key": "北京师范大学[公办]",
    "major": "物理学类",
    "direction": "",
@@ -1353,6 +1371,7 @@
   {
    "slot": 19,
    "school": "北京邮电大学",
+   "school_display": "北京邮电大学（公办）",
    "school_key": "北京邮电大学[公办]",
    "major": "网络空间安全",
    "direction": "大类招生",
@@ -1410,6 +1429,7 @@
   {
    "slot": 20,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "网络空间安全",
    "direction": "含双学士学位",
@@ -1437,6 +1457,7 @@
   {
    "slot": 21,
    "school": "武汉大学",
+   "school_display": "武汉大学（公办）",
    "school_key": "武汉大学[公办]",
    "major": "化学类",
    "direction": "",
@@ -1492,6 +1513,7 @@
   {
    "slot": 22,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "生物技术",
    "direction": "北理工联培项目",
@@ -1605,6 +1627,7 @@
   {
    "slot": 23,
    "school": "电子科技大学(沙河校区)",
+   "school_display": "电子科技大学(沙河校区)（公办）",
    "school_key": "电子科技大学(沙河校区)(成都市)[公办]",
    "major": "软件工程",
    "direction": "国家卓越工程师教育培养计划特色班",
@@ -1630,6 +1653,7 @@
   {
    "slot": 24,
    "school": "大连理工大学",
+   "school_display": "大连理工大学（公办）",
    "school_key": "大连理工大学[公办]",
    "major": "工程力学",
    "direction": "力学工科基础拔尖计划班",
@@ -1685,6 +1709,7 @@
   {
    "slot": 25,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "软件工程",
    "direction": "",
@@ -1769,6 +1794,7 @@
   {
    "slot": 26,
    "school": "天津大学",
+   "school_display": "天津大学（公办）",
    "school_key": "天津大学[公办]",
    "major": "工科试验班",
    "direction": "国家试点学院精仪与光电信息类",
@@ -1913,6 +1939,7 @@
   {
    "slot": 27,
    "school": "北京邮电大学",
+   "school_display": "北京邮电大学（公办）",
    "school_key": "北京邮电大学[公办]",
    "major": "人工智能",
    "direction": "大类招生",
@@ -1970,6 +1997,7 @@
   {
    "slot": 28,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "电子信息类",
    "direction": "",
@@ -1997,6 +2025,7 @@
   {
    "slot": 29,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "计算机科学与技术",
    "direction": "",
@@ -2024,6 +2053,7 @@
   {
    "slot": 30,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "航空航天类",
    "direction": "",
@@ -2110,6 +2140,7 @@
   {
    "slot": 31,
    "school": "华北电力大学",
+   "school_display": "华北电力大学（北京）（公办）",
    "school_key": "华北电力大学(北京)[公办]",
    "major": "电气工程及其自动化",
    "direction": "",
@@ -2137,6 +2168,7 @@
   {
    "slot": 32,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "人工智能",
    "direction": "王湘浩班",
@@ -2252,6 +2284,7 @@
   {
    "slot": 33,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "数学类",
    "direction": "含双学士学位",
@@ -2279,6 +2312,7 @@
   {
    "slot": 34,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "车辆工程",
    "direction": "饶斌班",
@@ -2392,6 +2426,7 @@
   {
    "slot": 35,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "统计学类",
    "direction": "",
@@ -2507,6 +2542,7 @@
   {
    "slot": 36,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "数学类",
    "direction": "",
@@ -2622,6 +2658,7 @@
   {
    "slot": 37,
    "school": "中南大学",
+   "school_display": "中南大学（公办）",
    "school_key": "中南大学[公办]",
    "major": "计算机类",
    "direction": "",
@@ -2737,6 +2774,7 @@
   {
    "slot": 38,
    "school": "华北电力大学",
+   "school_display": "华北电力大学（北京）（公办）",
    "school_key": "华北电力大学(北京)[公办]",
    "major": "智能电网信息工程",
    "direction": "",
@@ -2764,6 +2802,7 @@
   {
    "slot": 39,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "电气类",
    "direction": "",
@@ -2791,6 +2830,7 @@
   {
    "slot": 40,
    "school": "华东师范大学",
+   "school_display": "华东师范大学（公办）",
    "school_key": "华东师范大学[公办]",
    "major": "物理学",
    "direction": "",
@@ -2904,6 +2944,7 @@
   {
    "slot": 41,
    "school": "重庆大学",
+   "school_display": "重庆大学（公办）",
    "school_key": "重庆大学[公办]",
    "major": "工科试验班",
    "direction": "卓越计划",
@@ -2929,6 +2970,7 @@
   {
    "slot": 42,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "工科试验班",
    "direction": "院士特色班",
@@ -3013,6 +3055,7 @@
   {
    "slot": 43,
    "school": "重庆大学",
+   "school_display": "重庆大学（公办）",
    "school_key": "重庆大学[公办]",
    "major": "计算机科学与技术",
    "direction": "拔尖计划",
@@ -3038,6 +3081,7 @@
   {
    "slot": 44,
    "school": "武汉大学",
+   "school_display": "武汉大学（公办）",
    "school_key": "武汉大学[公办]",
    "major": "经济学",
    "direction": "数智经济与管理创新班",
@@ -3093,6 +3137,7 @@
   {
    "slot": 45,
    "school": "中国医科大学",
+   "school_display": "中国医科大学（公办）",
    "school_key": "中国医科大学(沈阳市)[公办]",
    "major": "临床医学",
    "direction": "红医班",
@@ -3148,6 +3193,7 @@
   {
    "slot": 46,
    "school": "重庆大学",
+   "school_display": "重庆大学（公办）",
    "school_key": "重庆大学[公办]",
    "major": "电气工程及其自动化",
    "direction": "",
@@ -3173,6 +3219,7 @@
   {
    "slot": 47,
    "school": "武汉大学",
+   "school_display": "武汉大学（公办）",
    "school_key": "武汉大学[公办]",
    "major": "经济学类",
    "direction": "",
@@ -3228,6 +3275,7 @@
   {
    "slot": 48,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "物理学类",
    "direction": "含基础物理与天文学术新星培养实验班，珠海",
@@ -3312,6 +3360,7 @@
   {
    "slot": 49,
    "school": "中国政法大学",
+   "school_display": "中国政法大学（公办）",
    "school_key": "中国政法大学[公办]",
    "major": "法学",
    "direction": "北邮联合培养智慧法学实验班",
@@ -3367,6 +3416,7 @@
   {
    "slot": 50,
    "school": "华北电力大学",
+   "school_display": "华北电力大学（保定）（公办）",
    "school_key": "华北电力大学(保定)[公办]",
    "major": "电气工程及其自动化",
    "direction": "创新班",
@@ -3394,6 +3444,7 @@
   {
    "slot": 51,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "电气工程及其自动化",
    "direction": "",
@@ -3478,6 +3529,7 @@
   {
    "slot": 52,
    "school": "武汉大学",
+   "school_display": "武汉大学（公办）",
    "school_key": "武汉大学[公办]",
    "major": "临床医学",
    "direction": "5+3一体化中法自强班",
@@ -3535,6 +3587,7 @@
   {
    "slot": 53,
    "school": "武汉大学",
+   "school_display": "武汉大学（公办）",
    "school_key": "武汉大学[公办]",
    "major": "智慧城市与空间规划",
    "direction": "含时空智能方向",
@@ -3592,6 +3645,7 @@
   {
    "slot": 54,
    "school": "浙江大学医学院",
+   "school_display": "浙江大学医学院（公办）",
    "school_key": "浙江大学医学院[公办]",
    "major": "临床医学",
    "direction": "",
@@ -3649,6 +3703,7 @@
   {
    "slot": 55,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "大数据管理与应用",
    "direction": "",
@@ -3733,6 +3788,7 @@
   {
    "slot": 56,
    "school": "南京理工大学",
+   "school_display": "南京理工大学（公办）",
    "school_key": "南京理工大学[公办]",
    "major": "电子信息类",
    "direction": "鼎新创新人才班",
@@ -3819,6 +3875,7 @@
   {
    "slot": 57,
    "school": "南方医科大学",
+   "school_display": "南方医科大学（公办）",
    "school_key": "南方医科大学[公办]",
    "major": "临床医学",
    "direction": "八年制",
@@ -3876,6 +3933,7 @@
   {
    "slot": 58,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "工科试验班",
    "direction": "AI与计算机",
@@ -3991,6 +4049,7 @@
   {
    "slot": 59,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "工科试验班",
    "direction": "集成电路与电子信息",
@@ -4106,6 +4165,7 @@
   {
    "slot": 60,
    "school": "哈尔滨工业大学",
+   "school_display": "哈尔滨工业大学（威海）（公办）",
    "school_key": "哈尔滨工业大学(威海)[公办]",
    "major": "工科试验班",
    "direction": "未来信息",
@@ -4192,6 +4252,7 @@
   {
    "slot": 61,
    "school": "天津医科大学",
+   "school_display": "天津医科大学（公办）",
    "school_key": "天津医科大学[公办]",
    "major": "临床医学",
    "direction": "金显宅特色班",
@@ -4249,6 +4310,7 @@
   {
    "slot": 62,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "密码科学与技术",
    "direction": "潘承洞密码班",
@@ -4306,6 +4368,7 @@
   {
    "slot": 63,
    "school": "西安电子科技大学",
+   "school_display": "西安电子科技大学（公办）",
    "school_key": "西安电子科技大学[公办]",
    "major": "通信工程",
    "direction": "卓越班",
@@ -4363,6 +4426,7 @@
   {
    "slot": 64,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "理科试验班",
    "direction": "智能装备",
@@ -4478,6 +4542,7 @@
   {
    "slot": 65,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "自动化类",
    "direction": "",
@@ -4535,6 +4600,7 @@
   {
    "slot": 66,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "口腔医学",
    "direction": "5+3一体化",
@@ -4594,6 +4660,7 @@
   {
    "slot": 67,
    "school": "北京协和医学院",
+   "school_display": "北京协和医学院（公办）",
    "school_key": "北京协和医学院[公办]",
    "major": "药学",
    "direction": "",
@@ -4651,6 +4718,7 @@
   {
    "slot": 68,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "网络空间安全",
    "direction": "王湘浩班",
@@ -4766,6 +4834,7 @@
   {
    "slot": 69,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "电子信息类",
    "direction": "通信电子与光电方向",
@@ -4825,6 +4894,7 @@
   {
    "slot": 70,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "电气工程及其自动化",
    "direction": "",
@@ -4852,6 +4922,7 @@
   {
    "slot": 71,
    "school": "山东大学",
+   "school_display": "山东大学（公办）",
    "school_key": "山东大学[公办]",
    "major": "网络空间安全",
    "direction": "",
@@ -4909,6 +4980,7 @@
   {
    "slot": 72,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "电子科学与技术",
    "direction": "",
@@ -4934,6 +5006,7 @@
   {
    "slot": 73,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "计算机科学与技术",
    "direction": "",
@@ -5049,6 +5122,7 @@
   {
    "slot": 74,
    "school": "中国农业大学",
+   "school_display": "中国农业大学（公办）",
    "school_key": "中国农业大学[公办]",
    "major": "计算机类",
    "direction": "",
@@ -5162,6 +5236,7 @@
   {
    "slot": 75,
    "school": "四川大学",
+   "school_display": "四川大学（公办）",
    "school_key": "四川大学[公办]",
    "major": "临床医学",
    "direction": "五年制",
@@ -5189,6 +5264,7 @@
   {
    "slot": 76,
    "school": "华南理工大学",
+   "school_display": "华南理工大学（公办）",
    "school_key": "华南理工大学[公办]",
    "major": "数学类",
    "direction": "",
@@ -5275,6 +5351,7 @@
   {
    "slot": 77,
    "school": "北京交通大学",
+   "school_display": "北京交通大学（公办）",
    "school_key": "北京交通大学[公办]",
    "major": "理科试验班类",
    "direction": "詹天佑试点班信息类",
@@ -5302,6 +5379,7 @@
   {
    "slot": 78,
    "school": "吉林大学",
+   "school_display": "吉林大学（公办）",
    "school_key": "吉林大学[公办]",
    "major": "理科试验班",
    "direction": "唐敖庆班",
@@ -5415,6 +5493,7 @@
   {
    "slot": 79,
    "school": "东北大学",
+   "school_display": "东北大学（公办）",
    "school_key": "东北大学[公办]",
    "major": "人工智能",
    "direction": "未来技术学院",
@@ -5557,6 +5636,7 @@
   {
    "slot": 80,
    "school": "苏州大学",
+   "school_display": "苏州大学（公办）",
    "school_key": "苏州大学[公办]",
    "major": "临床医学",
    "direction": "5+3一体化",
@@ -5701,6 +5781,7 @@
   {
    "slot": 81,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "金融工程",
    "direction": "",
@@ -5816,6 +5897,7 @@
   {
    "slot": 82,
    "school": "首都医科大学",
+   "school_display": "首都医科大学（公办）",
    "school_key": "首都医科大学[公办]",
    "major": "临床医学",
    "direction": "",
@@ -5873,6 +5955,7 @@
   {
    "slot": 83,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "生物科学类",
    "direction": "",
@@ -5959,6 +6042,7 @@
   {
    "slot": 84,
    "school": "天津医科大学",
+   "school_display": "天津医科大学（公办）",
    "school_key": "天津医科大学[公办]",
    "major": "口腔医学",
    "direction": "5+3一体化",
@@ -6016,6 +6100,7 @@
   {
    "slot": 85,
    "school": "南京航空航天大学",
+   "school_display": "南京航空航天大学（公办）",
    "school_key": "南京航空航天大学[公办]",
    "major": "人工智能",
    "direction": "",
@@ -6043,6 +6128,7 @@
   {
    "slot": 86,
    "school": "中南大学",
+   "school_display": "中南大学（公办）",
    "school_key": "中南大学[公办]",
    "major": "电子信息类",
    "direction": "",
@@ -6158,6 +6244,7 @@
   {
    "slot": 87,
    "school": "北京交通大学",
+   "school_display": "北京交通大学（公办）",
    "school_key": "北京交通大学[公办]",
    "major": "理科试验班类",
    "direction": "詹天佑试点班智能类",
@@ -6183,6 +6270,7 @@
   {
    "slot": 88,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "电子信息工程",
    "direction": "",
@@ -6210,6 +6298,7 @@
   {
    "slot": 89,
    "school": "厦门大学",
+   "school_display": "厦门大学（公办）",
    "school_key": "厦门大学[公办]",
    "major": "能源动力类",
    "direction": "",
@@ -6325,6 +6414,7 @@
   {
    "slot": 90,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "自动化",
    "direction": "",
@@ -6350,6 +6440,7 @@
   {
    "slot": 91,
    "school": "东北大学",
+   "school_display": "东北大学（公办）",
    "school_key": "东北大学[公办]",
    "major": "自动化类",
    "direction": "",
@@ -6494,6 +6585,7 @@
   {
    "slot": 92,
    "school": "中山大学",
+   "school_display": "中山大学（公办）",
    "school_key": "中山大学[公办]",
    "major": "经济学类",
    "direction": "珠海",
@@ -6581,6 +6673,7 @@
   {
    "slot": 93,
    "school": "湖南大学",
+   "school_display": "湖南大学（公办）",
    "school_key": "湖南大学[公办]",
    "major": "通信工程",
    "direction": "",
@@ -6609,6 +6702,7 @@
   {
    "slot": 94,
    "school": "东北大学",
+   "school_display": "东北大学（公办）",
    "school_key": "东北大学[公办]",
    "major": "机器人工程",
    "direction": "",
@@ -6751,6 +6845,7 @@
   {
    "slot": 95,
    "school": "东北大学",
+   "school_display": "东北大学（公办）",
    "school_key": "东北大学[公办]",
    "major": "计算机科学与技术",
    "direction": "",
@@ -6893,6 +6988,7 @@
   {
    "slot": 96,
    "school": "中南大学",
+   "school_display": "中南大学（公办）",
    "school_key": "中南大学[公办]",
    "major": "自动化类",
    "direction": "自动化与电气类",
