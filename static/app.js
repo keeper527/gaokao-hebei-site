@@ -456,8 +456,22 @@
     return line;
   }
 
+  /* 行级章程明细（L1 · 2026-12-16 T-20261215-008 阶段A）：站点载荷把行内 `charter.items`
+   * 按内容去重到 `payload.charter_items`，行内只留 `items_ref`；这里按引用回填。
+   * 回填后与「行内带整份」逐字段相等（API 响应体仍是行内 items，两形态同一读取口）。 */
+  function charterItems(r) {
+    var ch = r && r.charter;
+    if (!ch) return [];
+    if (ch.items) return ch.items;
+    if (ch.items_ref !== undefined && ch.items_ref !== null) {
+      var table = (state.payload && state.payload.charter_items) || [];
+      return table[ch.items_ref] || [];
+    }
+    return [];
+  }
+
   function detailRow(r) {
-    var items = (r.charter && r.charter.items) || [];
+    var items = charterItems(r);
     if (!items.length) return "";
     var lis = items.map(function (it, i) {
       var named = it.major_named
@@ -498,7 +512,7 @@
     $("plan-table").querySelector("tbody").innerHTML = shown.map(function (r) {
       var m = fmtMargin(r.margin_used);
       var notes = (r.risk_notes || []).concat(r.b1_notes || []).join("；");
-      var hasItems = r.charter && r.charter.items && r.charter.items.length;
+      var hasItems = charterItems(r).length;
       return "<tr" + (hasItems ? ' class="expandable" data-slot="' + esc(r.slot) + '"' : "") + ">" +
         '<td class="num">' + esc(r.slot) + "</td>" +
         '<td><span class="tag ' + esc(r.risk_layer) + '">' + esc(LAYER_CN[r.risk_layer] || r.risk_layer) + "</span></td>" +

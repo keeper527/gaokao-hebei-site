@@ -129,7 +129,20 @@
     if (!orig) return Promise.reject(new Error("无 fetch"));
     return orig(path).then(function (r) {
       if (!r.ok) throw new Error("静态件缺失：" + path);
-      return r.text();
+      /* L2（T-20261215-008 阶段A）：`data/plan-*.json` / `data/list-*.md` 以 gzip 落盘。
+         按魔数 0x1f 0x8b 判：是 gzip ⇒ DecompressionStream 解回原文；托管侧若已按
+         Content-Encoding 解过 ⇒ arrayBuffer 拿到的是原文，直接按 UTF-8 解码。 */
+      return r.arrayBuffer().then(function (buf) {
+        var arr = new Uint8Array(buf);
+        if (arr.length > 1 && arr[0] === 0x1f && arr[1] === 0x8b) {
+          if (typeof DecompressionStream !== "function") {
+            throw new Error("浏览器不支持解压（DecompressionStream）：" + path);
+          }
+          var stream = new Blob([arr]).stream().pipeThrough(new DecompressionStream("gzip"));
+          return new Response(stream).text();
+        }
+        return new TextDecoder("utf-8").decode(arr);
+      });
     });
   }
   function getJson(path) { return getText(path).then(function (t) { return JSON.parse(t); }); }
@@ -175,10 +188,49 @@
     var b = bandOf(CASE);
     return !!(b && b.why_absent);
   }
+  /* 索引落盘形态 v2（2026-12-16 T-20261215-008 阶段A）：句子模板化 + 专业名 intern。
+     **回填规则与 Python 端 `why_absent.expand_school_index` 是同一套**：句子 = 校名 + 「·专业」+
+     「：」+ 模板（占位符 `\u0000i\u0000` 按 args 回填）；措辞仍全部来自导出端，前端只做回填。
+     形状不是 v2（旧 blob）⇒ fail-closed 报错：按旧形状解析 = 答错。 */
+  function waExpand(idx) {
+    if (!idx || idx.schema !== "why-absent-index/v2") {
+      throw new Error("归因索引不是 v2 形状（请重建站点）：" + (idx && idx.schema));
+    }
+    var tpls = idx.templates || [], majors = idx.majors || [];
+    function fill(tid, args) {
+      var t = tpls[tid];
+      if (typeof t !== "string") throw new Error("索引模板号越界：" + tid);
+      return t.replace(/\u0000(\d+)\u0000/g, function (_, d) {
+        var i = parseInt(d, 10);
+        if (!(i < args.length)) throw new Error("索引模板占位符与参数不符：" + tid + "/" + i);
+        return String(args[i]);
+      });
+    }
+    var out = {};
+    for (var k in idx) if (Object.prototype.hasOwnProperty.call(idx, k)) out[k] = idx[k];
+    var schools = {}, src = idx.schools || {};
+    for (var key in src) {
+      if (!Object.prototype.hasOwnProperty.call(src, key)) continue;
+      var row = src[key], name = row.name || key;
+      var units = [], us = row.units || [];
+      for (var i = 0; i < us.length; i++) {
+        var u = us[i];
+        var major = majors[u[0]];
+        if (typeof major !== "string") throw new Error("索引专业号越界：" + u[0]);
+        var head = name + (major ? ("·" + major) : "") + "：";
+        units.push([major, u[1], u[2], head + fill(u[3], u[4] || [])]);
+      }
+      var rollup = [], rs = row.rollup || [];
+      for (var j = 0; j < rs.length; j++) rollup.push(fill(rs[j][0], rs[j][1] || []));
+      schools[key] = { name: name, n: row.n, codes: row.codes, rollup: rollup, units: units };
+    }
+    out.schools = schools;
+    return out;
+  }
   function whyAbsentAnswer(req) {
     var school = String((req && req.school) || "");
     var major = String((req && req.major) || "");
-    return whyAbsentIndex(CASE).then(function (idx) {
+    return whyAbsentIndex(CASE).then(waExpand).then(function (idx) {
       var schools = idx.schools || {};
       var have = Object.prototype.hasOwnProperty.call(schools, normName(school));
       var wa = { ok: idx.ok !== false, problems: idx.problems || [], schema: idx.source_schema,
