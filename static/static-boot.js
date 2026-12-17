@@ -329,8 +329,11 @@
 
   function pageHead(cur, band) {
     if (band) {
+      /* 步长 1（2026-12-17 阶段 B）：`lo == hi` ⇒ 不再印「覆盖 x–x 分」 */
       return "本页档位 <b>" + CASE + "</b>：" + band.subject_cn + " " + band.score + " 分" +
-        "（本档覆盖 " + band.lo + "–" + band.hi + " 分：你的分数落在这个区间，用的就是这一页）";
+        (band.lo === band.hi
+          ? "（一分一档：这一页就是 " + band.score + " 分的方案）"
+          : "（本档覆盖 " + band.lo + "–" + band.hi + " 分：你的分数落在这个区间，用的就是这一页）");
     }
     return "本页案例 <b>" + CASE + "</b>" + (cur ? "：" + cur.input_cn : "");
   }
@@ -422,7 +425,8 @@
       var hit = bandHit(subject, score);
       var b = hit ? bandOf(hit) : null;
       if (!b) { say(SERVICE.band_miss); return; }
-      say("→ " + hit + "：" + b.subject_cn + " " + b.score + " 分档（覆盖 " + b.lo + "–" + b.hi + " 分）");
+      say("→ " + hit + "：" + b.subject_cn + " " + b.score + " 分" +
+        (b.lo === b.hi ? "（一分一档）" : "档（覆盖 " + b.lo + "–" + b.hi + " 分）"));
       window.location.search = "?case=" + encodeURIComponent(hit);
     };
     if (box) {
