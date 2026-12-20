@@ -204,6 +204,7 @@ button.ghost {
 }
 button.ghost:hover:not(:disabled) { border-color: var(--brand); color: var(--brand); box-shadow: none; transform: none; }
 .status { color: var(--muted); font-size: 13px; margin-left: 4px; }
+.status-err { color: #b91c1c; font-weight: 600; }
 
 /* ---------- 摘要 KPI ---------- */
 .summary-card { padding: 20px 24px; }
@@ -330,6 +331,7 @@ td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tag.bao { background: var(--bao-soft); color: #04724f; }
 .tag.absolute_bao { background: var(--abs-soft); color: #6527c4; }
 .tag.pref { background: var(--brand-soft); color: var(--brand-dark); font-weight: 600; }
+.tag.wait { background: #fef3c7; color: #92400e; font-weight: 600; }
 
 .risk { font-size: 12.5px; }
 .risk.hard { color: #b91c1c; font-weight: 600; }

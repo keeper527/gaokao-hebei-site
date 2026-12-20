@@ -322,23 +322,45 @@
     sub.addEventListener("change", refreshAutoRank);
   }
 
+  /* T-20261218-007：再选科目（两科 · 可选）。返回 { pair: [a,b] | null, error: "" | "..." }。
+     两科都没选 ⇒ pair=null（不带 selection 字段 ⇒ 不启用选科硬过滤，与旧版逐字相同）；
+     只选一科 / 两科相同 ⇒ error —— 前端当场如实拦下（禁悄悄当成「没选」）。 */
+  function selectionPair() {
+    var a = $("selection-a"), c = $("selection-b");
+    if (!a || !c) return { pair: null, error: "" };
+    var va = a.value || "", vb = c.value || "";
+    if (!va && !vb) return { pair: null, error: "" };
+    if (!va || !vb) return { pair: null, error: "再选科目要两科一起选（现在只选了一科）。" };
+    if (va === vb) return { pair: null, error: "再选科目不能两科都选「" + va + "」。" };
+    return { pair: [va, vb], error: "" };
+  }
+
   function body() {
     var b = { subject: $("subject").value };
     var score = $("score").value.trim();
     var rank = $("rank").value.trim();
     if (score) b.score = parseInt(score, 10);
     if (rank) b.rank = parseInt(rank, 10);
+    var sp = selectionPair();
+    if (sp.pair) b.selection = sp.pair;
     var prefs = buildPrefs();
     if (prefs) b.prefs = prefs;
     return b;
   }
 
-  function setStatus(text) { $("status-line").textContent = text || ""; }
+  function setStatus(text) {
+    var el = $("status-line");
+    el.textContent = text || "";
+    el.className = "status";
+  }
 
+  /* T-20261218-007：失败如实显示在页面上（不再只弹阻塞式 alert）。
+     #result 整块隐藏 ⇒ 不留半份旧结果；原因文本由服务端 / 校验给出，前端不改写。 */
   function fail(msg) {
-    setStatus("");
     $("result").hidden = true;
-    window.alert(msg);
+    var el = $("status-line");
+    el.textContent = "未生成：" + (msg || "生成失败");
+    el.className = "status status-err";
   }
 
   function post(url, payload) {
@@ -511,6 +533,7 @@
 
     $("plan-table").querySelector("tbody").innerHTML = shown.map(function (r) {
       var m = fmtMargin(r.margin_used);
+      var mark = selectionRowMark(r);
       var notes = (r.risk_notes || []).concat(r.b1_notes || []).join("；");
       var hasItems = charterItems(r).length;
       return "<tr" + (hasItems ? ' class="expandable" data-slot="' + esc(r.slot) + '"' : "") + ">" +
@@ -525,7 +548,7 @@
         '<td class="num ' + m.cls + '">' + m.text + "</td>" +
         '<td class="num">' + esc(r.confidence === "high" ? "高" : (r.confidence === "low" ? "低" : "中")) + "</td>" +
         "<td>" + charterCell(r.charter) + "</td>" +
-        '<td class="note">' + esc(notes || "—") + "</td>" +
+        '<td class="note">' + mark + esc(notes || (mark ? "" : "—")) + "</td>" +
         "</tr>" + detailRow(r);
     }).join("");
 
@@ -671,6 +694,64 @@
       (a.stale ? " · 代际不一致：" + (a.stale_reasons || []).join(" / ") : "");
   }
 
+  /* T-20261218-007：结果凭据行 —— 目标年度 / 数据 / 规则 / 算法版本 + 生成时间。
+     全部照抄响应体（`payload.versions` 四元组 + `payload.generated_at`）：缺哪项就少写哪项，
+     不编造默认值；整个都没有（静态版预生成件）⇒ 保持隐藏。 */
+  function renderVersionLine(payload) {
+    var el = $("version-line");
+    if (!el) return;
+    var v = payload.versions || {};
+    var parts = [];
+    if (v.target_year !== undefined && v.target_year !== null && v.target_year !== "") {
+      parts.push("目标年度 " + v.target_year);
+    }
+    if (v.dataset_version) parts.push("数据版本 " + v.dataset_version);
+    if (v.rules_version) parts.push("规则版本 " + v.rules_version);
+    if (v.algorithm_version) parts.push("算法版本 " + v.algorithm_version);
+    if (payload.generated_at) parts.push("生成时间 " + payload.generated_at);
+    if (!parts.length) {
+      el.textContent = "";
+      el.hidden = true;
+      return;
+    }
+    el.hidden = false;
+    el.textContent = "本方案版本：" + parts.join(" · ") +
+      "（版本不同时结果可能不同，请按凭据上的版本对照）";
+  }
+
+  /* T-20261218-007：选科筛选披露行 —— 正文句**逐字**来自响应体
+     `selection_filter.statement`（单一来源 = 服务端 coverage_domain，与清单 §六 同一批数），
+     前端不拼句、不重算数字（W14 / W74 同族）。开关只看 `enabled === true`：
+     · 启用且有 statement ⇒ 逐字显示；
+     · 启用但没有 statement ⇒ 如实告警（绝不静默隐藏、装作没筛过）；
+     · 未启用 / 缺块（含静态版预生成件）⇒ 隐藏并清空。 */
+  function renderSelection(payload) {
+    var el = $("selection-result");
+    if (!el) return;
+    var sf = (payload && payload.selection_filter) || null;
+    if (!sf || sf.enabled !== true) {
+      el.textContent = "";
+      el.hidden = true;
+      el.className = "hint";
+      return;
+    }
+    el.hidden = false;
+    if (sf.statement) {
+      el.className = "hint hint-ok";
+      el.textContent = sf.statement;
+    } else {
+      el.className = "hint hint-warn";
+      el.textContent = "选科筛选已启用，但本次响应没有附带筛选说明：" +
+        "请直接对照当年招生计划与招生章程逐条核对。";
+    }
+  }
+
+  /* 行级选科标记：只读响应体布尔 `selection_needs_review`（未启用选科时该键不存在 ⇒ 无标记）。 */
+  function selectionRowMark(r) {
+    return (r && r.selection_needs_review === true)
+      ? '<span class="tag wait">选科待核验</span> ' : "";
+  }
+
   function render(payload) {
     state.payload = payload;
     state.layer = "";
@@ -684,6 +765,8 @@
     $("layer-filter").innerHTML = opts;
 
     renderSummary(payload.summary);
+    renderVersionLine(payload);
+    renderSelection(payload);
     renderBao(payload);
     renderLayerCards(payload);
     renderTable();
@@ -773,6 +856,11 @@
 
   $("plan-form").addEventListener("submit", function (ev) {
     ev.preventDefault();
+    var selErr = selectionPair().error;
+    if (selErr) {
+      fail(selErr);
+      return;
+    }
     var payload = body();
     if (payload.score === undefined && payload.rank === undefined) {
       fail("请填写高考总分，或填写位次。");
