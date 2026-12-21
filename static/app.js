@@ -19,7 +19,10 @@
 
   var state = {
     payload: null, layer: "", text: "",
-    schema: null, conflicts: [], open: {}
+    schema: null, conflicts: [], open: {},
+    /* T-20261218-006 余下：/api/meta 给的当前已发布版本四元组（页面照抄回请求用，
+       只从服务端取、不写死）；versionsRequired / versionsError 决定拿不到时怎么如实说 */
+    versions: null, versionsRequired: false, versionsError: null
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -335,6 +338,33 @@
     return { pair: [va, vb], error: "" };
   }
 
+  /* T-20261218-006 余下：服务当前已发布版本四元组（`/api/meta` 的 `versions`）。
+     四项俱全、类型合法（target_year 整数 / 三个版本号非空字符串）⇒ 返回可照抄回请求的
+     四个键；不全 ⇒ null（**半给也不带** —— 服务端半给 = 400 missing_version，不猜补齐）。 */
+  function versionQuad() {
+    var keys = ["dataset_version", "rules_version", "algorithm_version"];
+    var v = state.versions;
+    if (!v || typeof v !== "object") return null;
+    if (typeof v.target_year !== "number" || !isFinite(v.target_year)) return null;
+    var out = { target_year: v.target_year };
+    for (var i = 0; i < keys.length; i++) {
+      var k = keys[i];
+      if (typeof v[k] !== "string" || !v[k].replace(/\s/g, "")) return null;
+      out[k] = v[k];
+    }
+    return out;
+  }
+
+  /* 服务要求自带版本（`versions_required`）而页面没拿到 ⇒ 提交前如实拦下（别发一个
+     注定 400 的请求、也别静默空提交）。返回 "" = 无问题。 */
+  function versionsProblem() {
+    if (!state.versionsRequired) return "";
+    if (versionQuad()) return "";
+    return "服务版本信息未取到" +
+      (state.versionsError ? "（" + state.versionsError + "）" : "") +
+      "：当前服务要求每次请求自带年度版本，暂时无法提交；请稍后重试。";
+  }
+
   function body() {
     var b = { subject: $("subject").value };
     var score = $("score").value.trim();
@@ -343,6 +373,13 @@
     if (rank) b.rank = parseInt(rank, 10);
     var sp = selectionPair();
     if (sp.pair) b.selection = sp.pair;
+    var vq = versionQuad();
+    if (vq) {
+      b.target_year = vq.target_year;
+      b.dataset_version = vq.dataset_version;
+      b.rules_version = vq.rules_version;
+      b.algorithm_version = vq.algorithm_version;
+    }
     var prefs = buildPrefs();
     if (prefs) b.prefs = prefs;
     return b;
@@ -752,6 +789,25 @@
       ? '<span class="tag wait">选科待核验</span> ' : "";
   }
 
+  /* T-20261218-007：偏好作用方式回执上屏（「偏好影响」）—— 每行**逐字**来自响应体
+     `pref_effect.items`（服务端与清单 §三 同源同句，前端不拼句、不重算数字）。
+     缺块（例：静态版预生成件）⇒ 隐藏并清空。 */
+  function renderPrefEffect(payload) {
+    var el = $("pref-effect");
+    if (!el) return;
+    var pe = (payload && payload.pref_effect) || null;
+    var items = (pe && pe.items) || [];
+    if (!pe || !items.length) {
+      el.innerHTML = "";
+      el.hidden = true;
+      el.className = "hint";
+      return;
+    }
+    el.hidden = false;
+    el.className = pe.enabled === true ? "hint hint-ok" : "hint";
+    el.innerHTML = items.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
+  }
+
   function render(payload) {
     state.payload = payload;
     state.layer = "";
@@ -767,6 +823,7 @@
     renderSummary(payload.summary);
     renderVersionLine(payload);
     renderSelection(payload);
+    renderPrefEffect(payload);
     renderBao(payload);
     renderLayerCards(payload);
     renderTable();
@@ -833,6 +890,11 @@
       out.textContent = "请先填学校名（不填专业就答整所学校）。";
       return;
     }
+    var vp = versionsProblem();
+    if (vp) {
+      out.textContent = vp;
+      return;
+    }
     out.textContent = "正在查这一条…";
     post(spec.path, payload).then(function (r) {
       var d = r.json || {};
@@ -861,6 +923,11 @@
       fail(selErr);
       return;
     }
+    var vp = versionsProblem();
+    if (vp) {
+      fail(vp);
+      return;
+    }
     var payload = body();
     if (payload.score === undefined && payload.rank === undefined) {
       fail("请填写高考总分，或填写位次。");
@@ -879,6 +946,11 @@
   });
 
   function doExport(fmt) {
+    var vp = versionsProblem();
+    if (vp) {
+      fail(vp);
+      return;
+    }
     var payload = body();
     payload.fmt = fmt;
     setStatus("正在导出…");
@@ -919,6 +991,11 @@
     state.schema = m.prefs_schema || null;
     state.conflicts = m.conflict_pairs || [];
     state.effectCn = m.preset_effect_cn || {};
+    /* T-20261218-006 余下：版本四元组只从服务端取（静态版 meta 也有 ⇒ 静态页照抄无害，
+       静态 boot 不看请求体；服务版 require_versions 翻转后缺它 = 400） */
+    state.versions = m.versions || null;
+    state.versionsRequired = m.versions_required === true;
+    state.versionsError = m.versions_error || null;
     renderPrefs(state.schema);
     renderPresets(m.prefs_presets);
     if (m.scope_note) $("scope-note").textContent = m.scope_note;
